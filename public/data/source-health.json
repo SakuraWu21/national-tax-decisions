@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-05T22:41:24+08:00",
+  "generatedAt": "2026-12-06T22:01:12+08:00",
   "sources": [
     {
       "source": "福建省",
-      "checked": 150,
-      "checkedThisRun": 150,
+      "checked": 152,
+      "checkedThisRun": 152,
       "succeeded": 0,
-      "failed": 150,
+      "failed": 152,
       "status": "unreachable",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
-      "lastError": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/ (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "pendingRetries": 145
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
+      "lastError": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /pingtanswj/zfxxgkzl/zfxxgkml/qtgg/ (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "pendingRetries": 147
     },
     {
       "source": "河南省",
-      "checked": 75,
-      "checkedThisRun": 75,
+      "checked": 76,
+      "checkedThisRun": 76,
       "succeeded": 0,
-      "failed": 75,
+      "failed": 76,
       "status": "unreachable",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
-      "lastError": "ConnectTimeout: HTTPSConnectionPool(host='etax.henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /web/dzswj/ythclient/mh.html?LM_ID=3021001&NVG=4&aisiteOutPageId=8febe400d8f54a61bd30d8d52e879473 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etax.henan.chinatax.gov.cn', port=443) at 0x744a2846f7d0>, 'Connection to etax.henan.chinatax.gov.cn timed out. (connect timeout=9)'))",
-      "pendingRetries": 73
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
+      "lastError": "ConnectTimeout: HTTPSConnectionPool(host='etax.henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /web/dzswj/ythclient/mh.html?LM_ID=3021001&NVG=4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etax.henan.chinatax.gov.cn', port=443) at 0x71b406ce7fb0>, 'Connection to etax.henan.chinatax.gov.cn timed out. (connect timeout=9)'))",
+      "pendingRetries": 74
     },
     {
       "source": "贵州省",
@@ -30,19 +30,19 @@
       "succeeded": 0,
       "failed": 32,
       "status": "unreachable",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
       "lastError": "ConnectionError: HTTPSConnectionPool(host='guizhou.chinatax.gov.cn', port=443): Max retries exceeded with url: /sjpd/ass/tzgg_59745/ (Caused by NewConnectionError(\"HTTPSConnection(host='guizhou.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "pendingRetries": 29
     },
     {
       "source": "广西壮族自治区",
-      "checked": 65,
-      "checkedThisRun": 65,
-      "succeeded": 56,
+      "checked": 69,
+      "checkedThisRun": 69,
+      "succeeded": 60,
       "failed": 9,
       "status": "degraded",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
-      "lastError": "ConnectTimeout: HTTPConnectionPool(host='guangxi.chinatax.gov.cn', port=8000): Max retries exceeded with url: /nanning/xxgk/swjcgg/ (Caused by ConnectTimeoutError(<HTTPConnection(host='guangxi.chinatax.gov.cn', port=8000) at 0x744a14f67410>, 'Connection to guangxi.chinatax.gov.cn timed out. (connect timeout=9)'))",
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
+      "lastError": "ConnectTimeout: HTTPConnectionPool(host='guangxi.chinatax.gov.cn', port=8000): Max retries exceeded with url: /nanning/xxgk/swjcgg/ (Caused by ConnectTimeoutError(<HTTPConnection(host='guangxi.chinatax.gov.cn', port=8000) at 0x71b404bd16a0>, 'Connection to guangxi.chinatax.gov.cn timed out. (connect timeout=9)'))",
       "pendingRetries": 17
     },
     {
@@ -52,29 +52,29 @@
       "succeeded": 3,
       "failed": 6,
       "status": "degraded",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
       "lastError": "SSLError: HTTPSConnectionPool(host='gdzwfw.gov.cn', port=443): Max retries exceeded with url: /portal/index?region=440100 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gdzwfw.gov.cn'. (_ssl.c:1011)\")))",
       "pendingRetries": 4
     },
     {
       "source": "江苏省",
-      "checked": 17,
-      "checkedThisRun": 17,
-      "succeeded": 17,
+      "checked": 37,
+      "checkedThisRun": 37,
+      "succeeded": 37,
       "failed": 0,
       "status": "degraded",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
       "lastError": "",
       "pendingRetries": 6
     },
     {
       "source": "浙江省",
-      "checked": 20,
-      "checkedThisRun": 20,
-      "succeeded": 7,
+      "checked": 21,
+      "checkedThisRun": 21,
+      "succeeded": 8,
       "failed": 13,
       "status": "degraded",
-      "lastCheckedAt": "2026-12-05T22:41:24+08:00",
+      "lastCheckedAt": "2026-12-06T22:01:12+08:00",
       "lastError": "ConnectionError: HTTPConnectionPool(host='portal.zjzwfw.gov.cn', port=80): Max retries exceeded with url: /pc/portal/hall (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='portal.zjzwfw.gov.cn', port=80): Read timed out. (read timeout=28)\"))",
       "pendingRetries": 1
     }
