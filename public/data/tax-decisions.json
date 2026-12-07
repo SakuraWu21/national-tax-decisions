@@ -25,7 +25,7 @@
     "officialPublishDate": "2026-12-07",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-07",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -34,7 +34,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(钦市税二稽处〔2026〕36号等)_国家税务总局钦州市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-061c164dfe6f8b1d",
@@ -62,7 +62,7 @@
     "officialPublishDate": "2026-12-07",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-07",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -71,7 +71,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(钦市税二稽处〔2026〕36号等)_国家税务总局钦州市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-bb8227c6866331f6",
@@ -99,7 +99,7 @@
     "officialPublishDate": "2026-12-07",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-07",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -108,7 +108,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(钦市税稽处〔2026〕57号等)_国家税务总局钦州市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-be2017139a93bd64",
@@ -136,7 +136,7 @@
     "officialPublishDate": "2026-12-07",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-07",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -145,7 +145,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(钦市税稽处〔2026〕57号等)_国家税务总局钦州市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b7f1e039d9cd4883",
@@ -210,7 +210,7 @@
     "officialPublishDate": "2026-12-03",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-06",
-    "lastVerifiedDate": "2026-12-06",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -220,6 +220,43 @@
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
+  },
+  {
+    "id": "DOC-889d6ff2844d6ec6",
+    "caseGroupId": "CASE-0ea2cce088dc1fd9",
+    "province": "江苏省",
+    "city": "苏州市",
+    "district": null,
+    "issuingAuthority": "国家税务总局苏州市税务局第二稽查局",
+    "inspectionAuthority": "国家税务总局苏州市税务局第二稽查局",
+    "partyName": "苏州新凯迪模具钢材有限公司",
+    "unifiedSocialCreditCode": "91320507056656914G",
+    "legalRepresentative": null,
+    "documentType": "税务处理决定书",
+    "documentNumber": "苏州税二稽处〔2026〕245号",
+    "relatedTreatmentDocumentNumber": "苏州税二稽处〔2026〕245号",
+    "relatedPenaltyDocumentNumber": null,
+    "violationFacts": null,
+    "taxTypes": null,
+    "recoveredTaxAmount": null,
+    "lateFeeAmount": null,
+    "fineAmount": null,
+    "confiscatedIncomeAmount": null,
+    "result": null,
+    "decisionDate": null,
+    "officialPublishDate": "2026-12-03",
+    "thirdPartyPublishDate": null,
+    "firstDiscoveredDate": "2026-12-08",
+    "lastVerifiedDate": "2026-12-08",
+    "completeness": "仅公告送达/仅文号线索",
+    "sourceLevel": "税务机关官网",
+    "verificationStatus": "已核验",
+    "officialUrl": "https://jiangsu.chinatax.gov.cn/art/2026/12/3/art_9363_1808924.html",
+    "attachmentUrl": null,
+    "backupUrl": null,
+    "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第二稽查局税务文书送达公告(2026年第96号)",
+    "pageStatus": "正常",
+    "notes": null
   },
   {
     "id": "DOC-b305db5a2fc95fe1",
@@ -247,7 +284,7 @@
     "officialPublishDate": "2026-12-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -284,7 +321,7 @@
     "officialPublishDate": "2026-12-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -321,7 +358,7 @@
     "officialPublishDate": "2026-12-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -358,7 +395,7 @@
     "officialPublishDate": "2026-12-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -395,7 +432,7 @@
     "officialPublishDate": "2026-12-01",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-02",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -432,7 +469,7 @@
     "officialPublishDate": "2026-12-01",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-02",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -469,7 +506,7 @@
     "officialPublishDate": "2026-12-01",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-05",
-    "lastVerifiedDate": "2026-12-06",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -506,7 +543,7 @@
     "officialPublishDate": "2026-12-01",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-05",
-    "lastVerifiedDate": "2026-12-06",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -543,7 +580,7 @@
     "officialPublishDate": "2026-12-01",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-05",
-    "lastVerifiedDate": "2026-12-06",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -589,7 +626,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(南宁市柔易餐饮有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-70da9c6f393ac998",
@@ -626,7 +663,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(南宁市柔易餐饮有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-16dbb907ec171179",
@@ -663,7 +700,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西安勇程建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b4786c929aa391f6",
@@ -700,7 +737,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西安勇程建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-8007dd45d249151c",
@@ -737,7 +774,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西御辉莱新能源科技有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-d1d7b73178d58818",
@@ -774,7 +811,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西御辉莱新能源科技有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-74dc7392ab8d1280",
@@ -1033,7 +1070,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西极捷眷建筑材料有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-8f42a06d36d32a97",
@@ -1070,7 +1107,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西极捷眷建筑材料有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-2a465d21f24e683f",
@@ -1107,7 +1144,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西武拓章建筑工程有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1a339a43736438ad",
@@ -1144,7 +1181,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西武拓章建筑工程有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-19fed2c918c2202d",
@@ -1181,7 +1218,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西浩学菲学建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-37e5900ebe141d25",
@@ -1218,7 +1255,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西浩学菲学建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1f68d5ddf500e866",
@@ -1477,7 +1514,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西秉晟德机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-3a3eab1aabc0fb4b",
@@ -1514,7 +1551,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西秉晟德机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ca4444b85201c33d",
@@ -1551,7 +1588,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西绿华商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-2e6b8e73c76e8cba",
@@ -1588,7 +1625,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西绿华商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-2d9f6f9291e4dc20",
@@ -1699,7 +1736,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西蒙织鑫建筑工程有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-033f6d47eafe10bf",
@@ -1736,7 +1773,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西蒙织鑫建筑工程有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0ff91e928f97e4b0",
@@ -1773,7 +1810,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西迈当斯商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a78d69f9f52bdf69",
@@ -1810,7 +1847,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西迈当斯商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-896eda5d39cfd351",
@@ -1847,7 +1884,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西途昌信息咨询有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-07a2b9143ddc190d",
@@ -1884,7 +1921,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局稽查局税务文书送达公告(广西途昌信息咨询有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-96d91418e13c4b49",
@@ -3133,7 +3170,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3170,7 +3207,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3281,7 +3318,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3318,7 +3355,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3355,7 +3392,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3392,7 +3429,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3429,7 +3466,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3466,7 +3503,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3503,7 +3540,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3540,7 +3577,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3577,7 +3614,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3614,7 +3651,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3651,7 +3688,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3688,7 +3725,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3799,7 +3836,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3836,7 +3873,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -3947,7 +3984,7 @@
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-26",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -4206,7 +4243,7 @@
     "officialPublishDate": "2026-11-24",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -4243,7 +4280,7 @@
     "officialPublishDate": "2026-11-24",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -5501,7 +5538,7 @@
     "officialPublishDate": "2026-11-05",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-06",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -6130,7 +6167,7 @@
     "officialPublishDate": "2026-11-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -6167,7 +6204,7 @@
     "officialPublishDate": "2026-11-02",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-03",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -8450,18 +8487,18 @@
     "documentNumber": "鄂税三稽处〔2026〕8号",
     "relatedTreatmentDocumentNumber": "鄂税三稽处〔2026〕8号",
     "relatedPenaltyDocumentNumber": "鄂税三稽罚〔2026〕8号",
-    "violationFacts": "我局于2025年6月16日起,对你2020年1月1日-2020年12月31日期间的涉税情况进行检查,确认你有如下违法事实,并作出如下处罚决定: 根据《税务处理决定书》(鄂税三稽处〔2026〕8号)认定你存在以下违法事实: 经查,你于2020年提供装修服务取得收入163,804.00元,未进行纳税申报。 根据《中华人民共和国税收征收管理法》(2015年4月24日发布的主席令第二十三号修订)第六十四条第二款:“纳税人不进行纳税申报,不缴或者少缴应纳税款的,由税务机关追缴其不缴或者少缴的税款、滞纳金,并处不缴或者少缴的税款百分之五十以上五倍以下的罚款。 根据《内蒙古自治区国家税务局内蒙古自治区地方税务局关于发布〈内蒙古自治区税务行政处罚裁量基准〉的公告》(内蒙古自治区国家税务局内蒙古自治区地方税务局公告2017年第8号):“三、违反纳税申报管理类(三)纳税人不进行纳税申报,不缴或者少缴应纳税款的。 《中华人民共和国税收征收管理法》第六十四条第二款,由税务机关追缴其不缴或者少缴的税款、滞纳金,并处不缴或者少缴的税款百分之五十以上五倍以下的罚款。 1.不缴或者少缴税款100万元以下的,处百分之五十以上一倍以下罚款; ”之规定,决定对你个人不进行纳税申报造成少缴税款2,129.45元处以0.5倍罚款,即1,064.73元。",
+    "violationFacts": "我局于2025年6月16日起,对你(地址:内蒙古鄂尔多斯市伊金霍洛旗纳林陶亥镇道劳岱村沟门社034号)2020年1月1日-2020年12月31日期间的涉税情况进行检查,违法事实及处理决定如下: 经查,你于2020年提供装修服务取得收入163,804.00元,未进行纳税申报。 ”之规定,对你少缴的个人所得税税款,按日加收滞纳税款万分之五的滞纳金。",
     "taxTypes": "个人所得税",
     "recoveredTaxAmount": 2129.45,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
-    "result": "综上所述,对你共处罚款1,064.73元。 到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "result": "你在2020年应税收入为163,804.00元,应纳税额=163,804.00*1.3%=2,129.45元,应补缴个人所得税2,129.45元。 综上,你在2020年应税收入为163,804.00元,应补缴个人所得税2,129.45元,并就上述税款按日加收万分之五的滞纳金。",
     "decisionDate": "2026-09-29",
     "officialPublishDate": "2026-10-09",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-13",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -8498,7 +8535,7 @@
     "officialPublishDate": "2026-10-09",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-13",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -8646,7 +8683,7 @@
     "officialPublishDate": "2026-10-08",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-09",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -9756,7 +9793,7 @@
     "officialPublishDate": "2026-09-28",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-29",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -9941,7 +9978,7 @@
     "officialPublishDate": "2026-09-24",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-01",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -9978,7 +10015,7 @@
     "officialPublishDate": "2026-09-24",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-01",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10422,7 +10459,7 @@
     "officialPublishDate": "2026-09-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-21",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10459,7 +10496,7 @@
     "officialPublishDate": "2026-09-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-21",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10755,7 +10792,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10829,7 +10866,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10866,7 +10903,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10903,7 +10940,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10940,7 +10977,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -10977,7 +11014,7 @@
     "officialPublishDate": "2026-09-15",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-15",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -12494,7 +12531,7 @@
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -12531,7 +12568,7 @@
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -13419,7 +13456,7 @@
     "officialPublishDate": "2026-08-11",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-12",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -14381,7 +14418,7 @@
     "officialPublishDate": "2026-07-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-07-31",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -14418,7 +14455,7 @@
     "officialPublishDate": "2026-07-28",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-04",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "待核验",
@@ -14455,7 +14492,7 @@
     "officialPublishDate": "2026-07-28",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-04",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "待核验",
@@ -14677,7 +14714,7 @@
     "officialPublishDate": "2026-07-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -16231,7 +16268,7 @@
     "officialPublishDate": "2026-03-10",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-07-26",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "待核验",
@@ -16527,7 +16564,7 @@
     "officialPublishDate": "2026-01-26",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -16564,7 +16601,7 @@
     "officialPublishDate": "2026-01-23",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-24",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
@@ -16601,7 +16638,7 @@
     "officialPublishDate": "2026-01-23",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
-    "lastVerifiedDate": "2026-12-07",
+    "lastVerifiedDate": "2026-12-08",
     "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
