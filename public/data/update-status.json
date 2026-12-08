@@ -1,13 +1,13 @@
 {
   "status": "degraded",
-  "lastUpdated": "2026-12-08T00:48:21+08:00",
-  "lastRunStartedAt": "2026-12-08T00:03:14+08:00",
-  "lastRunCompletedAt": "2026-12-08T00:48:21+08:00",
-  "lastSuccessfulRunAt": "2026-12-08T00:48:21+08:00",
-  "lastDataChangeAt": "2026-12-08T00:48:21+08:00",
+  "lastUpdated": "2026-12-09T00:07:21+08:00",
+  "lastRunStartedAt": "2026-12-08T23:24:46+08:00",
+  "lastRunCompletedAt": "2026-12-09T00:07:21+08:00",
+  "lastSuccessfulRunAt": "2026-12-09T00:07:21+08:00",
+  "lastDataChangeAt": "2026-12-09T00:07:21+08:00",
   "lastProductionDeploymentAt": null,
-  "sourceCommit": "63d79be0b3353993e52f3955c95a19653903f8e1",
-  "workflowRunId": "47861496505",
+  "sourceCommit": "538551d6182ab05e6329f9293b9d5d9edb2ca1aa",
+  "workflowRunId": "48093088082",
   "deploymentStatus": "pending",
   "timezone": "Asia/Shanghai",
   "nextScheduledUpdate": "每日 12:07 主任务；12:37 补偿任务（北京时间）",
@@ -20,9 +20,9 @@
   "pending": 10,
   "invalidLinks": 3,
   "newCompleteDocuments": 0,
-  "newClues": 1,
-  "newRecords": 1,
-  "updatedRecords": 61,
+  "newClues": 0,
+  "newRecords": 0,
+  "updatedRecords": 4,
   "duplicateRecords": 63,
   "failedSources": [
     "福建省",
@@ -32,9 +32,9 @@
     "广东省",
     "江苏省",
     "浙江省",
-    "新疆维吾尔自治区",
-    "山东省",
     "青海省",
+    "山东省",
+    "新疆维吾尔自治区",
     "北京市",
     "caqfy.sxfywcourt.gov.cn",
     "amr.gd.gov.cn",
@@ -44,14 +44,14 @@
     "吉林省",
     "dtyg.gov.cn",
     "etax.shandong.chinatax.gov.cn",
-    "重庆市",
     "heyuan.gov.cn",
     "宁夏回族自治区",
+    "重庆市",
     "sxgy.sxfywcourt.gov.cn",
-    "xaytfy.sxfywcourt.gov.cn",
-    "xalhfy.sxfywcourt.gov.cn",
-    "xazy.sxfywcourt.gov.cn",
     "甘肃省",
+    "xalhfy.sxfywcourt.gov.cn",
+    "xaytfy.sxfywcourt.gov.cn",
+    "xazy.sxfywcourt.gov.cn",
     "szwz.gov.cn",
     "sht.rizhao.gov.cn",
     "sjw.gzlps.gov.cn",
@@ -63,8 +63,8 @@
     "cac.gov.cn",
     "ccps.gov.cn",
     "cma.gov.cn",
-    "cmse.gov.cn",
     "court.gov.cn",
+    "cmse.gov.cn",
     "csrc.gov.cn",
     "etax.anhui.chinatax.gov.cn",
     "etax.anhui.chinatax.gov.cn:8443",
@@ -88,8 +88,8 @@
     "gzxr.gov.cn",
     "天津市",
     "湖南省",
-    "its.jiangsu.chinatax.gov.cn",
     "ja.gov.cn",
+    "its.jiangsu.chinatax.gov.cn",
     "湖北省",
     "its.fujian.chinatax.gov.cn:4433",
     "jyj.huizhou.gov.cn",
@@ -98,10 +98,10 @@
     "moe.gov.cn",
     "mof.gov.cn",
     "mofcom.gov.cn",
-    "mps.gov.cn",
     "jyj.zhuzhou.gov.cn",
-    "ncsti.gov.cn",
+    "mps.gov.cn",
     "ncac.gov.cn",
+    "ncsti.gov.cn",
     "ndcpa.gov.cn",
     "lntzb.gov.cn",
     "ndrc.gov.cn",
@@ -118,182 +118,203 @@
     "tsrj.henan.chinatax.gov.cn",
     "yanta.gov.cn",
     "wlpt.mzj.gz.gov.cn",
-    "yuxi.gov.cn",
     "tpass.sichuan.chinatax.gov.cn:8443",
-    "zcom.zj.gov.cn",
+    "yuxi.gov.cn",
     "云南省",
+    "zcom.zj.gov.cn",
     "zjskw.gov.cn",
     "zrzyt.zj.gov.cn"
   ],
   "runSuccess": true,
-  "message": "本次已核验来源新增1份文书；检索覆盖不完整，不能据此认定其他日期没有新文书。本轮可访问117页，访问失败690页，持久化待复核696个链接。",
+  "message": "本次已核验来源新增0份文书；检索覆盖不完整，不能据此认定其他日期没有新文书。本轮可访问109页，访问失败694页，持久化待复核700个链接。",
   "runMode": "scheduled",
   "coverageStatus": "partial",
   "auditedPages": 829,
-  "accessiblePages": 117,
-  "failedPages": 690,
+  "accessiblePages": 109,
+  "failedPages": 694,
   "unresolvedPages": 19,
-  "retryQueueSize": 696,
+  "retryQueueSize": 700,
   "pendingCandidates": [
     {
       "url": "https://henan.chinatax.gov.cn/shangqiu/2026/12-04/144641.html",
       "title": "国家 税务 总局商丘市税务局第二稽查局税务文书 送达公告 商税二稽公〔2026〕21号 - 国家税务总局商丘市税务局",
       "dateHint": "2026-12-04",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /shangqiu/2026/12-04/144641.html (Caused by NewConnectionError(\"HTTPSConnection(host='henan.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "url": "https://fujian.chinatax.gov.cn/qzsswj/xxgk/sjxxgk/qtgg_23603/202612/t20261204_653566.htm",
+      "title": "关于对福建安溪津津茶业有限公司《 税务处理决定书 》送达的公告 _ 其他公告 _ 国家税务总局泉州市税务局",
+      "dateHint": "2026-12-04",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
+      "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /qzsswj/xxgk/sjxxgk/qtgg_23603/202612/t20261204_653566.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://henan.chinatax.gov.cn/zhoukou/2026/12-03/144576.html",
       "title": "国家税务总局周口市税务局第一 稽查局 关于送达河南宏昆食品有限公司《 税务处理决定书 》《税务行政处罚决定书》的公告 - 国家税务总局周口市税务局",
       "dateHint": "2026-12-03",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /zhoukou/2026/12-03/144576.html (Caused by NewConnectionError(\"HTTPSConnection(host='henan.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/qzsswj/xxgk/sjxxgk/qtgg_23603/202612/t20261202_653416.htm",
       "title": "关于对福建呗得商贸有限公司《 税务处理决定书 》 送达 的 公告 _ 其他公告 _ 国家税务总局泉州市税务局",
       "dateHint": "2026-12-02",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /qzsswj/xxgk/sjxxgk/qtgg_23603/202612/t20261202_653416.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://xinjiang.chinatax.gov.cn/bygl/tzgg/202612/t20261201_162505.html",
       "title": "...局关于 送达 《 税务处理决定书 》、《税务行政处罚决定书》 的 公告",
       "dateHint": "2026-12-01",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "暂时无法访问"
     },
     {
       "url": "https://jiangsu.chinatax.gov.cn/art/2026/12/1/art_9223_1808055.html",
       "title": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
       "dateHint": "2026-12-01",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202612/t20261201_653378.htm",
       "title": "关于送达福州渝钧进出口贸易有限公司《催告书》的公告 _ 其他类 _ 国家税务总局福州市税务局",
       "dateHint": "2026-12-01",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202612/t20261201_653378.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202612/t20261201_653377.htm",
       "title": "关于 送达 福州市鼓楼区方同建材店《 税务处理决定书 》的 公告 _ 其他类 _ 国家税务总局福州市税务局",
       "dateHint": "2026-12-01",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202612/t20261201_653377.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202612/t20261201_653376.htm",
+      "title": "关于 送达 福州市仓山区述生五金商行《 税务处理决定书 》的 公告 _ 其他类 _ 国家税务总局福州市税务局",
+      "dateHint": "2026-12-01",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
+      "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202612/t20261201_653376.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202612/t20261201_653370.htm",
       "title": "关于 送达 福州市仓山区海钦建材店《 税务处理决定书 》的 公告 _ 其他类 _ 国家税务总局福州市税务局",
       "dateHint": "2026-12-01",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202612/t20261201_653370.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://cmse.gov.cn/xwzx/202611/t20261130_57959.html",
       "title": "神舟二十三号载人飞船 返回 舱成功着陆_中国载人航天官方网站",
       "dateHint": "2026-11-30",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='cmse.gov.cn', port=443): Max retries exceeded with url: /xwzx/202611/t20261130_57959.html (Caused by NameResolutionError(\"HTTPSConnection(host='cmse.gov.cn', port=443): Failed to resolve 'cmse.gov.cn' ([Errno -5] No address associated with hostname)\"))"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261127_443898.html",
       "title": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
       "dateHint": "2026-11-27",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://xinjiang.chinatax.gov.cn/htdq/tzgg/202611/t20261126_162372.html",
       "title": "... 税务总局 和田地区税务局 稽查局 关于送达《 税务处理决定书 》的公告",
       "dateHint": "2026-11-26",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "暂时无法访问"
     },
     {
       "url": "https://xinjiang.chinatax.gov.cn/htdq/tzgg/202611/t20261126_162371.html",
       "title": "... 税务总局 和田地区税务局 稽查局 关于送达《 税务处理决定书 》的公告",
       "dateHint": "2026-11-26",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "暂时无法访问"
     },
     {
       "url": "https://henan.chinatax.gov.cn/zhengzhou/2026/11-25/144200.html",
       "title": "国家税务总局郑州市税务局第三 稽查局 关于送达郑州亨亚正电子商务有限公司《 税务处理决定书 》的公告 - 国家税务总局郑州市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /zhengzhou/2026/11-25/144200.html (Caused by NewConnectionError(\"HTTPSConnection(host='henan.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "url": "https://henan.chinatax.gov.cn/kaifeng/2026/11-25/144196.html",
+      "title": "国家税务总局开封市税务局第一稽查局关于开封磐茂煤炭销售有限公司《 税务处理决定书 》的送达公告 - 国家税务总局开封市税务局",
+      "dateHint": "2026-11-25",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
+      "reason": "ConnectionError: HTTPSConnectionPool(host='henan.chinatax.gov.cn', port=443): Max retries exceeded with url: /kaifeng/2026/11-25/144196.html (Caused by NewConnectionError(\"HTTPSConnection(host='henan.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443803.html",
       "title": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西涵捷会建筑劳务有限公司)_国家税务总局南宁市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443795.html",
       "title": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西闲来晃晃旅行社有限公司)_国家税务总局南宁市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443787.html",
       "title": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西邂挺逅劳务有限公司)_国家税务总局南宁市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443785.html",
       "title": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西紫色光媚广告有限公司)_国家税务总局南宁市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443782.html",
       "title": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西京固投资有限公司)_国家税务总局南宁市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "无法确认当事人"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/qzsswj/xxgk/sjxxgk/qtgg_23603/202611/t20261125_652910.htm",
       "title": "关于对南安夏末汽车贸易有限公司《 税务处理决定书 》送达的公告 _ 其他公告 _ 国家税务总局泉州市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /qzsswj/xxgk/sjxxgk/qtgg_23603/202611/t20261125_652910.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202611/t20261125_652846.htm",
       "title": "关于送达福州市仓山区王雄建材经营部《税务处理决定书》的公告 _ 其他类 _ 国家税务总局福州市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202611/t20261125_652846.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202611/t20261125_652844.htm",
       "title": "关于送达福州市仓山区光儒五金商行《 税务处理决定书 》的公告 _ 其他类 _ 国家税务总局福州市税务局",
       "dateHint": "2026-11-25",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='fujian.chinatax.gov.cn', port=443): Max retries exceeded with url: /fzsswj/xxgk/gsgg/qtl/202611/t20261125_652844.htm (Caused by NewConnectionError(\"HTTPSConnection(host='fujian.chinatax.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "url": "https://yunnan.chinatax.gov.cn/art/2026/11/24/art_4026_93013.html",
       "title": "...物资有限公司《 税务处理决定书 》、《税务行政处罚决定书》的公告",
       "dateHint": "2026-11-24",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='yunnan.chinatax.gov.cn', port=443): Max retries exceeded with url: /art/2026/11/24/art_4026_93013.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='yunnan.chinatax.gov.cn', port=443): Read timed out. (read timeout=28)\"))"
     },
     {
       "url": "https://yunnan.chinatax.gov.cn/art/2026/11/24/art_4026_93012.html",
       "title": "...贸易有限公司《 税务处理决定书 》、《税务行政处罚决定书》的公告",
       "dateHint": "2026-11-24",
-      "lastCheckedAt": "2026-12-08T00:48:19+08:00",
+      "lastCheckedAt": "2026-12-09T00:07:19+08:00",
       "reason": "ConnectionError: HTTPSConnectionPool(host='yunnan.chinatax.gov.cn', port=443): Max retries exceeded with url: /art/2026/11/24/art_4026_93012.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='yunnan.chinatax.gov.cn', port=443): Read timed out. (read timeout=28)\"))"
     }
   ]
