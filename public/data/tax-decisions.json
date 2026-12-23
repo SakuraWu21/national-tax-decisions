@@ -34,7 +34,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局河池市税务局第二稽查局税务文书送达公告(河市税二稽公告〔2026〕103号)_国家税务总局河池市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-6cd8d15a622eaaa5",
@@ -71,7 +71,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局河池市税务局第二稽查局税务文书送达公告(河市税二稽公告〔2026〕103号)_国家税务总局河池市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f2c14d5c0affe09c",
@@ -294,6 +294,43 @@
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达常州春芳水泥制品有限公司《税务处理决定书》《税务行政处罚决定书》公告",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
+  },
+  {
+    "id": "DOC-91d084c90133ad0a",
+    "caseGroupId": "CASE-d6cbf4d8d328bb67",
+    "province": "江苏省",
+    "city": "苏州市",
+    "district": null,
+    "issuingAuthority": "国家税务总局苏州市税务局稽查局",
+    "inspectionAuthority": "国家税务总局苏州市税务局稽查局",
+    "partyName": "风起云(苏州)科技有限公司",
+    "unifiedSocialCreditCode": "91320509MAD2URMG02",
+    "legalRepresentative": null,
+    "documentType": "税务处理决定书",
+    "documentNumber": "苏州税稽处〔2026〕191号",
+    "relatedTreatmentDocumentNumber": "苏州税稽处〔2026〕191号",
+    "relatedPenaltyDocumentNumber": null,
+    "violationFacts": null,
+    "taxTypes": null,
+    "recoveredTaxAmount": null,
+    "lateFeeAmount": null,
+    "fineAmount": null,
+    "confiscatedIncomeAmount": null,
+    "result": null,
+    "decisionDate": null,
+    "officialPublishDate": "2026-12-16",
+    "thirdPartyPublishDate": null,
+    "firstDiscoveredDate": "2026-12-23",
+    "lastVerifiedDate": "2026-12-23",
+    "completeness": "仅公告送达/仅文号线索",
+    "sourceLevel": "税务机关官网",
+    "verificationStatus": "已核验",
+    "officialUrl": "https://gtm-cn-2r42yzjvn0s.jiangsu.chinatax.gov.cn/art/2026/12/16/art_9363_1813109.html",
+    "attachmentUrl": null,
+    "backupUrl": null,
+    "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局稽查局税务文书送达公告(2026年第93号)",
+    "pageStatus": "正常",
+    "notes": null
   },
   {
     "id": "DOC-da6e8fe7f1bb8b64",
