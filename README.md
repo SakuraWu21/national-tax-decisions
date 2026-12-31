@@ -24,7 +24,9 @@ npm run dev
 .venv\Scripts\python.exe scripts\verify_system.py
 ```
 
-首次没有历史文件时自动从 2026-01-01 回溯；后续默认检索过去 7 天，并重新核验历史待核验记录和失效链接。也可手动强制全量回溯：
+首次没有历史文件时自动从 2026-01-01 回溯。后续默认回溯 14 天，与官方栏目发现窗口一致，并重新核验历史待核验记录和失效链接。也可手动强制全量回溯。
+
+固定公告栏目见 `config/official_indexes.txt`。扫描包括 HTML 链接和内嵌 XML 公告行。同一栏目在重试队列和直扫任务中只计一次。总局官网只返回脚本时，采集器会尝试使用已安装的 Chrome 读取页面。未读到正文、访问受限或浏览器不可用时保留重试记录。
 
 ```powershell
 python scripts/update_tax_decisions.py --force-full

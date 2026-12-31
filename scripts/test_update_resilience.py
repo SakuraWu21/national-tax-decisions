@@ -10,13 +10,97 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import update_tax_decisions as updater
 import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_batch_filenames_bind_documents_to_their_own_recipients(self) -> None:
+        labels = [f"企业{i}有限公司(徐税稽处〔2026〕{i}号).pdf" for i in range(1, 24)]
+        body = "公告送达《税务处理决定书》\n" + "\n".join(labels)
+        self.assertEqual(len(updater.delivery_table_blocks(body)), 23)
+        attachments = [{"label": s, "ok": True, "text": "税务处理决定书"} for s in labels[:12]]
+        self.assertIsNone(updater.attachment_for_doc(attachments, "税务处理决定书", "徐税稽处〔2026〕23号"))
+        matched = updater.attachment_for_doc(attachments, "税务处理决定书", "徐税稽处〔2026〕2号")
+        self.assertEqual(matched["label"], labels[1])
+
+    def test_split_html_salutation_does_not_assign_an_unlabeled_party(self) -> None:
+        body = "某某商贸有限公司\n(\n统一社会信用代码\n:\n91321204MA1MXG6Y91\n):"
+        self.assertEqual(updater.candidate_subjects("", body), ["某某商贸有限公司"])
+        self.assertEqual(updater.candidate_subjects("", "甲方有限公司、乙方有限公司:"), [])
+
+    def test_numbered_delivery_list_with_parenthesized_id(self) -> None:
+        text = "公告送达名单\n1.甲方商贸有限公司(91321204MA1MXG6Y91)(泰税二稽处〔2026〕103号)"
+        self.assertEqual(updater.candidate_subjects("送达公告", text), ["甲方商贸有限公司"])
+
+    def test_repeated_recipient_rows_keep_processing_and_penalty_separate(self) -> None:
+        body = "发布日期:2026-12-29\n公告送达《税务处理决定书》《不予税务行政处罚决定书》《税务行政处罚决定书》\n"
+        body += "序号\n纳税人名称\n纳税人识别号\n文书字轨号\n"
+        for n, name, no in [(1, "甲方有限公司", "处〔2026〕160号"), (2, "甲方有限公司", "不罚〔2026〕13号"),
+                            (3, "乙方有限公司", "处〔2026〕161号"), (4, "乙方有限公司", "罚〔2026〕89号")]:
+            body += f"{n}\n{name}\n91210211MA10L8LX9N\n大税三稽{no}\n"
+        url = "https://dalian.chinatax.gov.cn/example.html"
+        fetched = updater.FetchResult(url, url, True, 200, "text/html", b"", body, "送达公告", "正常")
+        rows, _ = updater.parse_fetch(updater.SearchHit(url), fetched, date(2026, 12, 20), False)
+        self.assertEqual({(r["当事人名称"], r["决定书文号"]) for r in rows},
+                         {("甲方有限公司", "大税三稽处〔2026〕160号"), ("乙方有限公司", "大税三稽处〔2026〕161号"),
+                          ("乙方有限公司", "大税三稽罚〔2026〕89号")})
+
+    def test_keep_official_host_and_directory_when_normalizing(self) -> None:
+        url = "https://www.chinatax.gov.cn/chinatax/"
+        self.assertEqual(updater.normalize_url(url + "?utm_source=demo"), url)
+        legacy = updater.SearchHit("https://chinatax.gov.cn/chinatax/", query="retry-queue")
+        self.assertEqual(updater.retry_target(legacy), url)
+        self.assertEqual(updater.retry_target(updater.SearchHit(url)), url)
+        self.assertEqual(updater.retry_target(updater.SearchHit("https://jiangsu.chinatax.gov.cn/", query="retry-queue")),
+                         "https://jiangsu.chinatax.gov.cn/")
+
+    def test_column_reads_embedded_rows_and_ignores_stale_entries(self) -> None:
+        session = Mock()
+        url = "https://jiangsu.chinatax.gov.cn/col/col9280/index.html"
+        session.get.return_value = Mock(status_code=200, url=url, text="""
+            <script type="text/xml"><record><![CDATA[<li>
+            <a title="税务处理决定书送达公告" href="/art/2026/12/30/art_9280_1.html">...</a>
+            </li>]]></record><record><![CDATA[<li>
+            <a href="/art/2025/12/30/art_9280_2.html">税务处理决定书</a>
+            </li>]]></record></script>""")
+        evidence = {}
+        with patch.object(updater, "TODAY", date(2027, 1, 1)):
+            hits = updater.discover_official_index(session, url, evidence)
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(hits[0].title, "税务处理决定书送达公告")
+        self.assertEqual(evidence["status_code"], 200)
+        session.get.return_value.text = "<html><title>通知公告</title><body></body></html>"
+        with self.assertRaises(ValueError):
+            updater.discover_official_index(session, url)
+
+    def test_index_retry_has_one_result_and_keeps_history_on_failure(self) -> None:
+        old = "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg"
+        queue = {old: {"url": old, "failureCount": 4}}
+        audit = {"url": old + "/", "page_state": "暂时无法访问", "status_code": 412}
+        self.assertEqual(updater.separate_index_retries(updater.retry_queue_hits(queue), [audit]), [])
+        with tempfile.TemporaryDirectory() as folder, patch.object(updater, "RETRY_QUEUE_PATH", Path(folder)/"queue.json"):
+            failed = updater.update_retry_queue(queue, [audit])
+            self.assertEqual(list(failed), [old + "/"])
+            self.assertEqual(failed[old + "/"]["failureCount"], 5)
+            audit.update(page_state="栏目可读", status_code=200)
+            self.assertEqual(updater.update_retry_queue(failed, [audit]), {})
+
+    def test_reject_false_positive_responses(self) -> None:
+        for value in ("", "  ", "您的访问请求可能对网站造成安全威胁，请求已被阻断。", "403 Forbidden"):
+            self.assertTrue(updater.blocked_body(value))
+        self.assertFalse(updater.blocked_body("国家税务总局某市税务局税务处理决定书"))
+        self.assertTrue(updater.transient_access_failure({"status_code": 400}))
+        self.assertFalse(updater.transient_access_failure({"status_code": 404}))
+
+    def test_ignore_unrelated_search_results_without_suppressing_backlog(self) -> None:
+        url = "https://www.gov.cn/example.html"
+        self.assertFalse(updater.relevant_candidate(updater.SearchHit(url, "天气预报", "Bing HTML")))
+        self.assertTrue(updater.relevant_candidate(updater.SearchHit(url, "关于送达税务 处理决定书的公告", "Bing RSS")))
+        self.assertTrue(updater.relevant_candidate(updater.SearchHit(url, "待确认", "持久化失败重试", "retry-queue")))
+
     def test_audit_rotation_preserves_utf8_and_order_across_runs(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "candidate_audit.jsonl"

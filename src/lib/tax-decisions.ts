@@ -75,6 +75,8 @@ export type UpdateStatus = {
   runMode?: "scheduled" | "targeted";
   coverageStatus?: "complete" | "partial" | "unavailable";
   accessiblePages?: number;
+  indexPages?: number;
+  readableIndexes?: number;
   failedPages?: number;
   retryQueueSize?: number;
   pendingCandidates?: {

@@ -22,6 +22,7 @@ import shutil
 import subprocess
 import sys
 import time
+from threading import BoundedSemaphore
 import unicodedata
 import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -65,8 +66,8 @@ PUBLIC_CSV_PATH = PUBLIC_DOWNLOAD_DIR / "全国税务处理及行政处罚决定
 
 TZ_NAME = "Asia/Shanghai"
 PUBLIC_SCHEDULE = "每日 12:07 主任务；12:37 补偿任务（北京时间）"
-RECENT_LOOKBACK_DAYS = 7
-OFFICIAL_INDEX_LOOKBACK_DAYS = 14
+RECENT_LOOKBACK_DAYS = 14
+OFFICIAL_INDEX_LOOKBACK_DAYS = RECENT_LOOKBACK_DAYS
 
 
 def now_in_project_timezone() -> datetime:
@@ -258,6 +259,7 @@ class FetchResult:
     state: str
     error: str = ""
     attachments: list[dict] = field(default_factory=list)
+    method: str = "http"
 
 
 def console(message: str) -> None:
@@ -324,8 +326,6 @@ def normalize_url(url: str) -> str:
                 url = base64.urlsafe_b64decode(encoded[2:]).decode("utf-8", "ignore")
                 parsed = urlparse(url)
         host = parsed.netloc.lower().split("@")[-1]
-        if host.startswith("www."):
-            host = host[4:]
         path = re.sub(r"/{2,}", "/", unquote(parsed.path or "/"))
         query_items = []
         for key, values in parse_qs(parsed.query, keep_blank_values=True).items():
@@ -338,7 +338,8 @@ def normalize_url(url: str) -> str:
         scheme = parsed.scheme.lower() or "https"
         if scheme == "http" and host in HTTPS_UPGRADE_HOSTS:
             scheme = "https"
-        return urlunparse((scheme, host, path.rstrip("/") or "/", "", query, ""))
+        # www and a directory's final slash can be required for DNS or routing.
+        return urlunparse((scheme, host, path, "", query, ""))
     except Exception:
         return url
 
@@ -547,6 +548,7 @@ def date_from_listing_url(url: str) -> date | None:
     patterns = (
         r"/(20\d{2})(\d{2})/t(20\d{2})(\d{2})(\d{2})_",
         r"/(20\d{2})[-/](\d{1,2})[-/](\d{1,2})/",
+        r"/show/(20\d{2})(\d{2})(\d{2})\d+",
     )
     for pattern in patterns:
         match = re.search(pattern, url)
@@ -561,25 +563,43 @@ def date_from_listing_url(url: str) -> date | None:
     return None
 
 
-def discover_official_index(session: requests.Session, index_url: str) -> list[SearchHit]:
+def index_links(html: str) -> list:
+    # Several provincial sites embed actual announcement rows in XML inside scripts.
+    rows = re.findall(r"<record\b[^>]*>\s*<!\[CDATA\[(.*?)\]\]>\s*</record>", html, re.I | re.S)
+    soup = BeautifulSoup("\n".join(rows) if rows else html, "lxml")
+    return soup.find_all("a", href=True)
+
+
+def discover_official_index(session: requests.Session, index_url: str, evidence: dict | None = None) -> list[SearchHit]:
     """直接扫描官方公告栏目中的近期文章链接。"""
     response = session.get(index_url, timeout=(9, 28), allow_redirects=True)
+    if evidence is not None:
+        evidence.update(status_code=response.status_code, final_url=normalize_url(response.url))
     response.raise_for_status()
     response.encoding = response.apparent_encoding or response.encoding or "utf-8"
-    soup = BeautifulSoup(response.text, "lxml")
+    if not is_official_url(response.url) or (
+        urlparse(index_url).path != "/" and urlparse(response.url).path == "/"
+    ):
+        raise ValueError("公告栏目跳转到非目标页面")
+    anchors = index_links(response.text)
+    if not any(is_official_url(urljoin(response.url, a["href"])) and (
+        date_from_listing_url(a["href"]) or
+        (a.parent.name in {"tr", "li", "td"} and DATE_PATTERN.search(a.parent.get_text(" ", strip=True)))
+    ) for a in anchors if a.parent and a["href"] and not a["href"].startswith("#")):
+        raise ValueError("栏目未返回带日期的公告列表")
     cutoff = TODAY - timedelta(days=OFFICIAL_INDEX_LOOKBACK_DAYS)
     hits: dict[str, SearchHit] = {}
     hints = (*DOC_TYPES, "税务文书送达公告", "公告送达", "稽查局")
-    for anchor in soup.find_all("a", href=True):
+    for anchor in anchors:
         target = normalize_url(urljoin(response.url, anchor["href"]))
         if not is_official_url(target) or target == normalize_url(response.url):
             continue
-        label = clean_text(anchor.get_text(" ", strip=True) or anchor.get("title", ""))
-        context = clean_text(anchor.parent.get_text(" ", strip=True))[:240] if anchor.parent else label
+        label = clean_text(anchor.get("title", "") or anchor.get_text(" ", strip=True))
+        context = clean_text(anchor.parent.get_text(" ", strip=True))[:240] if anchor.parent and anchor.parent.name in ("li", "tr", "td") else label
         listing_date = date_from_listing_url(target)
         if listing_date and listing_date < cutoff:
             continue
-        if not any(hint in f"{label} {context}" for hint in hints):
+        if not any(hint in f"{label} {context}" for hint in (*hints, "送达")):
             continue
         hits[target] = SearchHit(target, label or context, "税务机关公告栏目", index_url)
         if len(hits) >= 120:
@@ -595,6 +615,9 @@ def relevant_candidate(hit: SearchHit) -> bool:
     if any(token in host for token in ("bing.com", "baidu.com", "google.com", "sogou.com", "so.com")):
         return False
     title = clean_text(hit.title)
+    if hit.provider in {"Bing HTML", "Bing RSS", "百度"} and title:
+        # A gov.cn search match alone also returns unrelated news, login and service pages.
+        return bool(re.search(r"税务.{0,8}(?:处理|处罚|稽查|送达|决定书)|税.{0,3}稽|稽查局|税收违法", re.sub(r"\s+", "", title)))
     return (
         not title
         or any(doc_type in title for doc_type in DOC_TYPES)
@@ -646,14 +669,23 @@ def discover_candidates(
 
     # 搜索入口彼此独立，可并行；每个任务使用自己的会话，避免跨线程共享连接状态。
     with ThreadPoolExecutor(max_workers=8) as executor:
-        future_map = {
-            executor.submit(provider, new_session(), query): (provider, query)
-            for provider, query in tasks
-        }
+        future_map = {}
+        for provider, query in tasks:
+            evidence = {}
+            args = (evidence,) if provider is discover_official_index else ()
+            future_map[executor.submit(provider, new_session(), query, *args)] = (provider, query, evidence)
         for future in as_completed(future_map):
-            provider, query = future_map[future]
+            provider, query, evidence = future_map[future]
             try:
-                hits.extend(future.result())
+                found = future.result()
+                hits.extend(found)
+                if discovery_audits is not None and provider is discover_official_index:
+                    discovery_audits.append({
+                        "checked_at": RUN_NOW.isoformat(timespec="seconds"),
+                        "provider": "税务机关公告栏目", "query": query, "url": normalize_url(query),
+                        **evidence, "page_state": "栏目可读",
+                        "title": "", "error": "", "records": 0, "candidates": len(found),
+                    })
             except Exception as exc:
                 errors.append(f"{provider.__name__}: {query}: {type(exc).__name__}: {exc}")
                 if discovery_audits is not None and is_official_url(query):
@@ -663,7 +695,8 @@ def discover_candidates(
                         "query": query,
                         "url": normalize_url(query),
                         "final_url": normalize_url(query),
-                        "status_code": None,
+                        "status_code": getattr(getattr(exc, "response", None), "status_code", None),
+                        **evidence,
                         "page_state": "暂时无法访问",
                         "title": "",
                         "error": f"{type(exc).__name__}: {exc}",
@@ -777,25 +810,91 @@ def fetch_attachment(session: requests.Session, url: str, label: str, referer: s
     return item
 
 
+def retry_target(hit: SearchHit) -> str:
+    """Restore official www hosts lost by the old normalizer, retaining the original audit key."""
+    parsed = urlparse(hit.url)
+    if (hit.query == "retry-queue" and parsed.netloc != "www.gov.cn"
+            and re.fullmatch(r"(?:[a-z0-9-]+\.)?gov\.cn", parsed.netloc)):
+        return parsed._replace(netloc="www." + parsed.netloc, scheme="https").geturl()
+    return hit.url
+
+
+def blocked_body(text: str) -> bool:
+    return not text.strip() or any(word in text[:1000].lower() for word in (
+        "请求已被阻断", "您的请求可能存在威胁", "访问被拦截", "安全验证", "触发 waf 防护",
+        "your ip is not allowed", "access denied", "just a moment...", "403 forbidden",
+    ))
+
+
+RENDER_SLOT = BoundedSemaphore(1)
+
+
+def render_public_html(url: str) -> str:
+    """Read script-only public pages in a fresh browser, never accepting a redirect or block page."""
+    if urlparse(url).netloc != "www.chinatax.gov.cn" or not url.startswith("https://"):
+        return ""
+    from playwright.sync_api import sync_playwright
+    with RENDER_SLOT, sync_playwright() as runtime:
+        browser = runtime.chromium.launch(channel="chrome", headless=True, timeout=12000)
+        try:
+            page = browser.new_page(locale="zh-CN", accept_downloads=False)
+            documents = []
+            page.on("response", lambda r: documents.append(r) if r.request.resource_type == "document"
+                    and r.frame == page.main_frame else None)
+            page.goto(url, wait_until="commit", timeout=12000)
+            page.wait_for_function("document.body && document.body.innerText.length > 150", timeout=8000)
+            text = page.locator("body").inner_text(timeout=3000)
+            if (documents and documents[-1].status == 200 and normalize_url(page.url) == normalize_url(url)
+                    and not blocked_body(text) and "税务" in text):
+                return page.content()
+            return ""
+        finally:
+            browser.close()
+
+
 def fetch_candidate(hit: SearchHit) -> FetchResult:
     session = new_session()
+    target = retry_target(hit)
+    if hit.query == "retry-queue":
+        # Persisted failures already retry across runs. Avoid four long connection waits per URL.
+        for scheme in ("http://", "https://"):
+            session.get_adapter(scheme).max_retries = Retry(total=1, connect=0, read=1, backoff_factor=1)
     try:
-        response = session.get(hit.url, timeout=(9, 28), allow_redirects=True)
+        try:
+            response = session.get(target, timeout=(9, 28), allow_redirects=True)
+        except requests.RequestException:
+            if target == hit.url:
+                raise
+            response = session.get(hit.url, timeout=(9, 28), allow_redirects=True)
         content = response.content[:30 * 1024 * 1024]
         content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
         final_url = normalize_url(response.url)
+        if is_official_url(hit.url) and (not is_official_url(final_url) or
+                (urlparse(hit.url).path != "/" and urlparse(final_url).path == "/")):
+            return FetchResult(hit.url, final_url, False, response.status_code, content_type, b"", "",
+                               hit.title, "暂时无法访问", "未到达官方目标页面")
         is_html = "html" in content_type or content.lstrip().startswith((b"<!DOCTYPE", b"<html", b"<HTML"))
         attachments: list[dict] = []
         title = hit.title
+        method = "http"
         if is_html:
             response.encoding = response.apparent_encoding or response.encoding or "utf-8"
             soup = BeautifulSoup(response.text, "lxml")
+            if response.status_code == 200 and not soup.get_text(strip=True) and soup.find("script"):
+                rendered = render_public_html(response.url)
+                if rendered:
+                    content = rendered.encode("utf-8")
+                    soup = BeautifulSoup(rendered, "lxml")
+                    method = "browser"
             for tag in soup(["script", "style", "noscript", "svg"]):
                 tag.decompose()
             title_tag = soup.find("title")
             if title_tag:
                 title = clean_text(title_tag.get_text(" ", strip=True))
-            body = soup.get_text("\n", strip=True)
+            body = (soup.body or soup).get_text("\n", strip=True)
+            if response.ok and (blocked_body(body) or blocked_body(title + " " + body[:100])):
+                return FetchResult(hit.url, final_url, False, response.status_code, content_type, b"", "",
+                                   hit.title, "暂时无法访问", "页面未返回有效正文或访问受限")
             attachment_links: dict[str, str] = {}
             for anchor in soup.find_all("a", href=True):
                 label = clean_text(anchor.get_text(" ", strip=True))
@@ -808,8 +907,10 @@ def fetch_candidate(hit: SearchHit) -> FetchResult:
                 ):
                     if href.startswith(("http://", "https://")):
                         attachment_links[normalize_url(href)] = label
-            # 只核验与目标文书相关的前 12 个附件，防止栏目页包含大量无关下载。
-            selected = list(attachment_links.items())[:12]
+            # 带独立文号的批量送达附件优先逐件核对，其余链接保留原上限。
+            numbered = [(url, label) for url, label in attachment_links.items()
+                        if is_official_url(url) and DOC_NO_PATTERN.search(label)]
+            selected = numbered[:60] if len(numbered) > 12 else list(attachment_links.items())[:12]
             with ThreadPoolExecutor(max_workers=4) as executor:
                 futures = [
                     executor.submit(fetch_attachment, session, url, label, response.url)
@@ -820,6 +921,9 @@ def fetch_candidate(hit: SearchHit) -> FetchResult:
             text = body
         else:
             text = extract_binary_text(content, content_type, final_url)
+            if response.ok and not text.strip():
+                return FetchResult(hit.url, final_url, False, response.status_code, content_type, b"", "",
+                                   hit.title, "需要人工核验", "附件或页面未能提取正文")
             if not title:
                 title = Path(urlparse(final_url).path).name
         state = detect_page_state(response.status_code, text, "")
@@ -827,16 +931,16 @@ def fetch_candidate(hit: SearchHit) -> FetchResult:
             state = "附件正常"
         return FetchResult(
             hit.url, final_url, response.ok, response.status_code, content_type, content,
-            compact_multiline(text), clean_text(title), state, attachments=attachments,
+            compact_multiline(text), clean_text(title), state, attachments=attachments, method=method,
         )
     except requests.RequestException as exc:
         return FetchResult(
-            hit.url, hit.url, False, None, "", b"", "", clean_text(hit.title),
+            hit.url, target, False, None, "", b"", "", clean_text(hit.title),
             "暂时无法访问", f"{type(exc).__name__}: {exc}",
         )
     except Exception as exc:
         return FetchResult(
-            hit.url, hit.url, False, None, "", b"", "", clean_text(hit.title),
+            hit.url, target, False, None, "", b"", "", clean_text(hit.title),
             "需要人工核验", f"{type(exc).__name__}: {exc}",
         )
 
@@ -940,6 +1044,9 @@ def candidate_subjects(title: str, text: str) -> list[str]:
         # 限定行首与企业后缀，避免把案情中提到的其他公司当成受送达人。
         r"(?:^|\n)\s*([\u4e00-\u9fffA-Za-z0-9·（）()]{2,70}?"
         r"(?:有限责任公司|股份有限公司|有限公司|公司|合作社|事务所|经营部|商行|商贸部|厂|店|中心))\s*[:：]",
+        # 泰州送达名单：1.企业名称(信用代码)(文号)。
+        r"(?:^|\n)\s*\d{1,4}[.、]\s*([^\n。；;：:]{2,70}?)\s*[(（][0-9A-HJ-NPQRTUWXY]{18}[)）]"
+        r"[)）]?\s*[(（][^\n()（）]{1,25}税[^\n()（）]{0,12}[处罚]〔\d{4}〕",
         r"(?:^|\n|\s)\d{0,3}\s*([\u4e00-\u9fffA-Za-z0-9·（）()]{2,70}?"
         r"(?:有限责任公司|股份有限公司|有限公司|公司|合作社|事务所|经营部|商行|商贸部|厂|店|中心))"
         r"\s+(?:[0-9A-HJ-NPQRTUWXY]{18}|\d{15})\s+[^\n。；;]{0,35}?税[^\n。；;]{0,12}?[处罚]",
@@ -972,7 +1079,41 @@ def candidate_subjects(title: str, text: str) -> list[str]:
                 and not suspicious_party_name(name)
             ):
                 names.append(name)
+    if not names:
+        # HTML spans can split the salutation, identifier label and parentheses across lines.
+        for match in re.finditer(
+            r"(?m)^[ \t]*([\u4e00-\u9fffA-Za-z0-9·()（） ]{2,70}?(?:公司|服务部|经营部|商行|厂|店|中心|研究所))"
+            r"\s*[:：]?\s*[(（]\s*(?:(?:统一社会信用代码|纳税人识别号|社会信用代码)\s*[:：]?\s*)?"
+            r"[0-9A-HJ-NPQRTUWXY]{18}\s*[)）]", text
+        ):
+            name = clean_text(match[1])
+            if name not in names and not suspicious_party_name(name):
+                names.append(name)
+    if not names:
+        names = list(dict.fromkeys(re.findall(
+            r"现向([\u4e00-\u9fffA-Za-z0-9·()（）]{2,60}?(?:公司|厂|商行|经营部))公告送达", text
+        )))
     return names[:30]
+
+
+def delivery_table_blocks(text: str) -> dict[str, str]:
+    """Match repeated rows by recipient before selecting a narrative context."""
+    rows: dict[str, list[str]] = {}
+    for match in re.finditer(
+        r"(?m)^([\u4e00-\u9fffA-Za-z0-9·()（）]{2,70}?(?:公司|厂|商行|经营部))"
+        r"[(（]([^\s()（）]{1,40}〔\d{4}〕\d+号)[)）]\.(?:pdf|docx?)\s*$", text, re.I
+    ):
+        if extract_doc_numbers(match[2]):
+            rows.setdefault(match[1], []).append(match[0])
+    if not re.search(r"纳税人名称\s+(?:纳税人识别号|统一社会信用代码)\s+(?:文书字轨号|税务(?:处理|行政处罚)决定书文号)", text):
+        return {name: "\n".join(group) for name, group in rows.items()}
+    for match in re.finditer(
+        r"(?m)^\d{1,5}\s+([^\n]{2,90}?)\s+(?:[0-9A-HJ-NPQRTUWXY]{18}|[0-9X]{15})\s+"
+        r"[^\n\s]{1,40}〔\d{4}〕\s*\d+号", text
+    ):
+        if match[1].endswith((*ENTITY_SUFFIXES, "研究所", "服务部")) and extract_doc_numbers(match[0]):
+            rows.setdefault(clean_text(match[1]), []).append(match[0])
+    return {name: "\n".join(group) for name, group in rows.items()}
 
 
 def subject_block(text: str, subject: str, all_subjects: list[str]) -> str:
@@ -1158,9 +1299,15 @@ def extract_result(text: str) -> str:
 def attachment_for_doc(attachments: list[dict], doc_type: str, doc_no: str) -> dict | None:
     normalized = normalized_doc_no(doc_no)
     for attachment in attachments:
-        haystack = f"{attachment.get('label', '')}\n{attachment.get('text', '')}"
-        if normalized and normalized in normalized_doc_no(haystack):
+        if normalized and normalized in normalized_doc_no(attachment.get("label", "")):
             return attachment
+    if any(DOC_NO_PATTERN.search(a.get("label", "")) for a in attachments):
+        return None
+    for attachment in attachments:
+        if normalized and normalized in normalized_doc_no(attachment.get("text", "")):
+            return attachment
+    if len(attachments) > 1:
+        return None
     for attachment in attachments:
         if doc_type in f"{attachment.get('label', '')}\n{attachment.get('text', '')}":
             return attachment
@@ -1193,6 +1340,7 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
         "query": hit.query,
         "url": hit.url,
         "final_url": fetched.final_url,
+        "method": fetched.method,
         "status_code": fetched.status_code,
         "page_state": fetched.state,
         "title": fetched.title,
@@ -1235,7 +1383,8 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
         audit["skip_reason"] = "无法确认2026年后发布日期，且文号年份早于2026"
         return [], audit
 
-    subjects = candidate_subjects(fetched.title, f"{fetched.text}\n{attachment_corpus}")
+    table = delivery_table_blocks(fetched.text)
+    subjects = list(table) or candidate_subjects(fetched.title, f"{fetched.text}\n{attachment_corpus}")
     if not subjects:
         audit["skip_reason"] = "无法确认当事人"
         return [], audit
@@ -1246,9 +1395,9 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
     records: list[dict] = []
 
     for subject in subjects:
-        block = subject_block(f"{fetched.text}\n{attachment_corpus}", subject, subjects)
+        block = table.get(subject) or subject_block(f"{fetched.text}\n{attachment_corpus}", subject, subjects)
         doc_numbers = extract_doc_numbers(block)
-        if len(subjects) == 1:
+        if len(subjects) == 1 and not table:
             # 单一当事人页面常把处理、处罚文号分散在不同正文段落；主体不存在歧义时，
             # 合并全页已确认文号，避免“最佳段落”只命中其中一份文书。
             for item in doc_numbers_global:
@@ -2021,6 +2170,19 @@ def retry_queue_hits(queue: dict[str, dict]) -> list[SearchHit]:
     ]
 
 
+def separate_index_retries(hits: list[SearchHit], discovery: list[dict]) -> list[SearchHit]:
+    """A scanned index is one check. Never count it again as an article."""
+    scanned = {row["url"].rstrip("/"): row for row in discovery}
+    remaining = []
+    for hit in hits:
+        index = scanned.get(hit.url.rstrip("/"))
+        if index is None:
+            remaining.append(hit)
+        elif hit.url != index["url"]:
+            index["legacy_url"] = hit.url
+    return remaining
+
+
 def transient_access_failure(audit: dict) -> bool:
     status_code = audit.get("status_code")
     try:
@@ -2028,7 +2190,7 @@ def transient_access_failure(audit: dict) -> bool:
     except (TypeError, ValueError):
         status_code = None
     return bool(
-        status_code in (403, 408, 412, 425, 429)
+        (status_code is not None and 400 <= status_code < 500 and status_code not in (404, 410))
         or (status_code is not None and status_code >= 500)
         or (status_code is None and clean_text(audit.get("error")))
         or clean_text(audit.get("page_state")) == "暂时无法访问"
@@ -2043,17 +2205,22 @@ def update_retry_queue(existing: dict[str, dict], audits: list[dict]) -> dict[st
         url = normalize_url(audit.get("url", ""))
         if not url or not is_official_url(url):
             continue
+        previous = queue.get(url, {})
+        alias = audit.get("legacy_url")
+        if alias and alias != url and alias.rstrip("/") == url.rstrip("/"):
+            older = queue.pop(alias, {})
+            if older.get("failureCount", 0) > previous.get("failureCount", 0):
+                previous = older
         # 已打开但解析失败的目标文书也要保留，规则修复后才能再次处理。
-        parse_failure = audit.get("skip_reason") == "无法确认当事人"
+        parse_failure = audit.get("skip_reason") == "无法确认当事人" or audit.get("page_state") == "需要人工核验"
         if transient_access_failure(audit) or parse_failure:
-            previous = queue.get(url, {})
             failures = int(previous.get("failureCount", 0) or 0) + 1
             delay_hours = 1 if failures == 1 else 6 if failures == 2 else 24
             queue[url] = {
                 "url": url,
                 "title": clean_text(audit.get("title")) or clean_text(previous.get("title")),
-                "provider": clean_text(audit.get("provider")) or clean_text(previous.get("provider")),
-                "query": clean_text(audit.get("query")) or clean_text(previous.get("query")),
+                "provider": clean_text(previous.get("provider")) or clean_text(audit.get("provider")),
+                "query": clean_text(previous.get("query")) or clean_text(audit.get("query")),
                 "firstFailedAt": previous.get("firstFailedAt") or now_text,
                 "lastFailedAt": now_text,
                 "failureCount": failures,
@@ -2097,7 +2264,7 @@ def write_source_health(audits: list[dict]) -> tuple[dict, list[str]]:
             1 for audit in matching
             if not transient_access_failure(audit)
             and audit.get("status_code") is not None
-            and 200 <= int(audit["status_code"]) < 500
+            and 200 <= int(audit["status_code"]) < 300
         )
         failed = sum(1 for audit in matching if transient_access_failure(audit))
         if matching:
@@ -2182,10 +2349,12 @@ def build_search_coverage(audits: list[dict], queue: dict[str, dict], run_mode: 
     accessible = sum(
         1 for audit in audits
         if isinstance(audit.get("status_code"), int) and 200 <= audit["status_code"] < 300
-        and audit.get("page_state") in NORMAL_STATES
+        and audit.get("page_state") in NORMAL_STATES | {"栏目可读", "内容不匹配"}
+        and not transient_access_failure(audit)
     )
     failed = sum(1 for audit in audits if transient_access_failure(audit))
-    unresolved = sum(1 for audit in audits if audit.get("skip_reason") == "无法确认当事人")
+    unresolved = sum(1 for audit in audits if not transient_access_failure(audit) and
+                     (audit.get("skip_reason") == "无法确认当事人" or audit.get("page_state") == "需要人工核验"))
     pending = []
     collected_urls = {
         normalize_url(url)
@@ -2212,6 +2381,8 @@ def build_search_coverage(audits: list[dict], queue: dict[str, dict], run_mode: 
             "partial" if failed or unresolved or queue or run_mode != "scheduled" else "complete"
         ),
         "auditedPages": len(audits),
+        "indexPages": sum(a.get("provider") == "税务机关公告栏目" and a.get("query") == a.get("url") for a in audits),
+        "readableIndexes": sum(a.get("page_state") == "栏目可读" for a in audits),
         "accessiblePages": accessible,
         "failedPages": failed,
         "unresolvedPages": unresolved,
@@ -2353,6 +2524,7 @@ def main() -> int:
             queued_hits = retry_queue_hits(existing_retry_queue)
             # 固定优先级：持久化失败/历史复核 > 官方栏目 > 搜索引擎。
             hits = merge_search_hits(hits, historical_hits, queued_hits)
+            hits = separate_index_retries(hits, discovery_audits)
         if args.max_pages:
             hits = hits[:args.max_pages]
         console(f"发现并去重候选链接：{len(hits)} 个")

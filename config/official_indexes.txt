@@ -1,3 +1,24 @@
 # 已确认会持续发布税务文书送达公告的官方栏目。
 # 程序还会从历史官方原文链接自动推导同类栏目，逐步扩大直扫范围。
 https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/
+https://guangxi.chinatax.gov.cn/xxgk/jcswgg/
+
+# 已从各市文书原页核对并实测可读取的通知公告栏目（含 XML 内嵌列表）。
+http://dalian.chinatax.gov.cn/col/col1715/index.html
+https://jiangsu.chinatax.gov.cn/col/col9193/index.html
+https://jiangsu.chinatax.gov.cn/col/col9223/index.html
+https://jiangsu.chinatax.gov.cn/col/col9280/index.html
+https://jiangsu.chinatax.gov.cn/col/col9363/index.html
+https://jiangsu.chinatax.gov.cn/col/col9386/index.html
+https://jiangsu.chinatax.gov.cn/col/col9432/index.html
+https://jiangsu.chinatax.gov.cn/col/col9479/index.html
+https://jiangsu.chinatax.gov.cn/col/col9508/index.html
+https://jiangsu.chinatax.gov.cn/col/col9566/index.html
+https://liaoning.chinatax.gov.cn/col/col516/index.html
+https://liaoning.chinatax.gov.cn/col/col590/index.html
+https://liaoning.chinatax.gov.cn/col/col701/index.html
+https://liaoning.chinatax.gov.cn/col/col738/index.html
+https://zhejiang.chinatax.gov.cn/col/col17763/index.html
+https://zhejiang.chinatax.gov.cn/col/col17803/index.html
+https://zhejiang.chinatax.gov.cn/col/col17823/index.html
+https://zhejiang.chinatax.gov.cn/col/col17883/index.html

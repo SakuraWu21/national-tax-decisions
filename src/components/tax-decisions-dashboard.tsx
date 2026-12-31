@@ -424,8 +424,9 @@ export function TaxDecisionsDashboard({ initialParams }: { initialParams: Record
             <AlertDescription className="block space-y-2">
               <p>
                 {status.runMode === "targeted" ? "最近一次为定向补录。" : "部分官网未能完成访问或解析。"}
-                本轮可访问 {status.accessiblePages ?? "—"} 页、访问失败 {status.failedPages ?? "—"} 页；
-                待重试 {status.retryQueueSize ?? "—"} 个链接。已核实的文书照常展示，未核实候选不计入收录数量。
+                本轮可读取 {status.accessiblePages ?? "—"} 页，访问失败 {status.failedPages ?? "—"} 页。
+                {!!status.indexPages && <>其中公告栏目可读取 {status.readableIndexes ?? "—"}/{status.indexPages} 个。</>}
+                待重试 {status.retryQueueSize ?? "—"} 个链接。未核实候选不计入收录数量。
               </p>
               {!!status.pendingCandidates?.length && (
                 <details>
