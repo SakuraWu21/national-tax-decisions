@@ -18,6 +18,15 @@ import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_signed_chinese_date_beats_inspection_date(self) -> None:
+        parse = updater.extract_decision_date
+        for footer, expected in [("二〇二六年十一月二十日", "2026-11-20"),
+                                 ("二Ｏ二六年七月十五日", "2026-07-15"),
+                                 ("二〇二六年十二月十五日*", "2026-12-15"),
+                                 ("二〇二六年二月三十一日", ""),
+                                 ("二〇二七年一月一日", "")]:
+            self.assertEqual(parse("检查至2026年5月8日。\n" + footer, "", "2026-12-29"), expected)
+
     def test_read_old_word_text_only_when_piece_bounds_are_valid(self) -> None:
         text = "附件\r修订后的税务执法文书式样\r目录\r税务处理决定书"
         word = bytearray(512)
@@ -30,11 +39,30 @@ class ContinuousUpdateTests(unittest.TestCase):
         self.assertEqual(body, text.replace("\r", "\n"))
         self.assertEqual(updater.word_unicode_body(word[:-2], clx), "")
         self.assertEqual(updater.word_unicode_body(word, clx[:-2]), "")
+        word[512:522] = "12××号".encode("utf-16le")
+        self.assertEqual(updater.word_unicode_body(word, clx), "")
         url = "https://www.yuxi.gov.cn/example.doc"
         result = updater.FetchResult(url, url, True, 200, "application/msword", b"", body, "", "正常")
         rows, audit = updater.parse_fetch(updater.SearchHit(url), result, date(2026, 1, 1), False)
         self.assertEqual(rows, [])
         self.assertIn("式样", audit["skip_reason"])
+
+    def test_prefer_attachment_header_over_cross_reference(self) -> None:
+        number = "南市税三稽处〔2026〕58号"
+        other = {"label": number, "text": "税务行政处罚决定书\n南市税三稽罚〔2026〕45号\n参照" + number}
+        target = {"text": "税务处理决定书\n" + number}
+        self.assertIsNone(updater.attachment_for_doc([other], "税务处理决定书", number))
+        self.assertIs(updater.attachment_for_doc([other, target], "税务处理决定书", number), target)
+
+    def test_correct_stale_attachment_only_for_verified_party_and_number(self) -> None:
+        old = {"当事人名称": "测试有限公司", "决定书文号": "南市税三稽处〔2026〕58号",
+               "来源级别": "税务机关官网", "附件链接": "https://guangxi.chinatax.gov.cn/old.doc"}
+        new = {**old, "附件链接": "https://guangxi.chinatax.gov.cn/new.doc"}
+        self.assertEqual(updater.merge_record(old, new)[0]["附件链接"], old["附件链接"])
+        new["_matched_attachment"] = True
+        self.assertEqual(updater.merge_record(old, new)[0]["附件链接"], new["附件链接"])
+        new["当事人名称"] = "其他有限公司"
+        self.assertEqual(updater.merge_record(old, new)[0]["附件链接"], old["附件链接"])
 
     def test_http_not_found_cannot_be_rescued_by_unrelated_attachment(self) -> None:
         url = "https://www.chinatax.gov.cn/removed"

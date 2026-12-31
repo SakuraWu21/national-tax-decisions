@@ -273,19 +273,19 @@
     "documentNumber": "南市税一稽处〔2026〕100号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕100号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕65号",
-    "violationFacts": "我局于2026年3月20日至2026年6月11日于对你公司(地址:南宁市青秀区民族大道168号翡翠园II区御瑛轩1单元702号)2025年6月6日至2025年12月31日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 经查询中国人民银行,你公司未开立资金账户。 经查询发票备注银行账户中国银行硚口区支行 1000000686563******。 综上,你公司取得的增值税发票已被税务机关证实为虚开发票,你公司开具上述12份增值税专用发票,无货物购进记录,与受票方无实际资金往来记录。 是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,违反了根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。 经查询金税三期税收管理系统、增值税发票电子底账管理系统中显示:经查,你公司2016年起领购增值税专用发票100份,发票代码:4500152130,发票号码:01123425~01123429(5份)、01123405~01123424(20份),发票代码:4500153130,发票号码:01213669~01213693(25份)、00949899~00949923(25份)、00504522~00504546(25份)。",
-    "taxTypes": "增值税",
+    "violationFacts": null,
+    "taxTypes": null,
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-06-11",
+    "decisionDate": null,
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "完整文书",
+    "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446054.html",
@@ -293,7 +293,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西信伽联贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 旧版附件包含重叠的修订文字,暂仅保留公告线索。"
   },
   {
     "id": "DOC-acf4f0e12daf3b74",
@@ -317,7 +317,7 @@
     "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-06-11",
+    "decisionDate": "2026-12-15",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
@@ -330,7 +330,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西信伽联贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“当事人名称”存在冲突:保留原值“广西信伽联贸易有限公司”,新值“广西霄廉贸易有限公司”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“当事人名称”存在冲突:保留原值“广西信伽联贸易有限公司”,新值“广西霄廉贸易有限公司”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-d108c0b1087d0bbd",
@@ -347,19 +347,19 @@
     "documentNumber": "南市税一稽处〔2026〕101号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕101号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕66号",
-    "violationFacts": "我局于2026年5月13日至2026年6月30日于对你公司(地址:南宁市青秀区民族大道178号昊然风景小区3号楼208号)2025年6月11日至2025年12月31日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 综上你公司开具21份增值税专用发票后走逃失联,未申报纳税,报备银行账户虚假,开具发票货物无购进记录,你公司是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。 经查询金税三期税收管理系统、增值税发票电子底账管理系统中显示:经查,你公司2016年起领购增值税专用发票100份,发票代码:4500152130,发票号码:01123425~01123429(5份)、01123405~01123424(20份),发票代码:4500153130,发票号码:01213669~01213693(25份)、00949899~00949923(25份)、00504522~00504546(25份)。",
-    "taxTypes": "增值税",
+    "violationFacts": null,
+    "taxTypes": null,
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-06-30",
+    "decisionDate": null,
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "完整文书",
+    "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446053.html",
@@ -367,7 +367,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西信联同贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 旧版附件包含重叠的修订文字,暂仅保留公告线索。"
   },
   {
     "id": "DOC-d8114821a60404a7",
@@ -391,7 +391,7 @@
     "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-06-30",
+    "decisionDate": "2026-12-15",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
@@ -404,7 +404,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西信联同贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-7a4bbbf768b5b128",
@@ -7680,7 +7680,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7689,11 +7689,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443814.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379886279.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379908388.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西兴咖涂机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379886279.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379908388.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-65eab7c8c09c59da",
@@ -7717,7 +7717,7 @@
     "fineAmount": 480000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7730,7 +7730,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西兴咖涂机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379886279.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379908388.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379886279.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656379908388.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-6ec05114a97d3aaa",
@@ -7828,7 +7828,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7837,11 +7837,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443801.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036238132.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036270685.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西宝康旺房地产有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036238132.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036270685.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-b03caf44abbdf2ae",
@@ -7865,7 +7865,7 @@
     "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7878,7 +7878,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西宝康旺房地产有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036238132.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036270685.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036238132.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125648036270685.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-e62fbf3e4524c92d",
@@ -7902,7 +7902,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7911,11 +7911,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443815.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911730792.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911769241.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西寻之杜劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911730792.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911769241.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-af3aec7ece226c54",
@@ -7939,7 +7939,7 @@
     "fineAmount": 430000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7952,7 +7952,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西寻之杜劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911730792.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911769241.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911730792.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125656911769241.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-1709baecba882988",
@@ -7976,7 +7976,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -7989,7 +7989,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西帮意禀机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-96ee01294ee265da",
@@ -8013,7 +8013,7 @@
     "fineAmount": 380000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": null,
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8026,7 +8026,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西帮意禀机械设备有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125641896709349.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125641896736984.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125641896709349.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125641896736984.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-10215a96321e3067",
@@ -8050,7 +8050,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8063,7 +8063,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西庆大供应链管理有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119840105.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119790019.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119840105.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119790019.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-cd0992d73e230eb7",
@@ -8087,7 +8087,7 @@
     "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8096,11 +8096,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443810.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119840105.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119790019.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西庆大供应链管理有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119840105.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654119790019.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-22bfd997e89971d7",
@@ -8124,7 +8124,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8133,11 +8133,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443811.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668919374.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668888722.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西庆降识贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668919374.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668888722.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-3d6dad28783d3c66",
@@ -8161,7 +8161,7 @@
     "fineAmount": 100000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8174,7 +8174,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西庆降识贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668919374.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668888722.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668919374.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125654668888722.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-4c53ec1b762b8335",
@@ -8198,7 +8198,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8207,11 +8207,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443804.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289019706.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289043034.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西晟傲建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289019706.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289043034.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-85249ae1b04a2f5f",
@@ -8235,7 +8235,7 @@
     "fineAmount": 200000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8248,7 +8248,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西晟傲建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289019706.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289043034.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289019706.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125650289043034.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-f86c21d338a730bb",
@@ -8420,7 +8420,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8429,11 +8429,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443813.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860186235.wps",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860158281.wps",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西素展商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860186235.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860158281.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 已按官方附件首页文号及当事人校正附件链接。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-0c782d41ef0fcb57",
@@ -8457,7 +8457,7 @@
     "fineAmount": 100000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-09-17",
+    "decisionDate": "2026-11-20",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
@@ -8470,7 +8470,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告(广西素展商贸有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860186235.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860158281.wps”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860186235.wps”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/P020261125655860158281.wps”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-2ffe58c591f3c2e6",
@@ -16178,24 +16178,24 @@
     "inspectionAuthority": "国家税务总局南宁市税务局第一稽查局",
     "partyName": "广西探凯能源有限公司",
     "unifiedSocialCreditCode": "91450100MAA7GCKA04",
-    "legalRepresentative": "李葱",
+    "legalRepresentative": null,
     "documentType": "税务处理决定书",
     "documentNumber": "南市税一稽处〔2026〕62号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕62号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕35号",
-    "violationFacts": "我局于对你公司(地址:广西壮族自治区南宁市青秀区金湖路63号金源·现代城2243号F-07)2022年2月16日至2023年07月1日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 发票代码4500221130,发票号码02338297~02338322(26份)、02338353~02338356(4份),货物名称为*其他化学制品*工业用裂解碳九,数量为825吨,金额5,998,556.40元,税额779,812.20元,价税合计6,778,368.60元,已经被国家税务总局重庆市税务局第二稽查局确认为虚开发票。 经查询你公司中国工商银行账户资金明细(账号:2102104109300******),发现你公司于2022年4月19日至6月27日共转账10,296,010.00元给山东华油盛润石油销售有限公司; 综上,你公司开具的60份增值税专用发票,进销货物品名或数量不符,与下游企业无资金往来,上述行为属于开具与实际经营业务情况不符的增值税专用发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开增值税专用发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。",
-    "taxTypes": "增值税",
+    "violationFacts": null,
+    "taxTypes": null,
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2025-03-26",
+    "decisionDate": null,
     "officialPublishDate": "2026-09-14",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-17",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "完整文书",
+    "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
@@ -16203,7 +16203,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西探凯能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 旧版附件包含重叠的修订文字,暂仅保留公告线索。"
   },
   {
     "id": "DOC-09a09ca1e00b2e97",
@@ -16215,7 +16215,7 @@
     "inspectionAuthority": "国家税务总局南宁市税务局第一稽查局",
     "partyName": "广西探凯能源有限公司",
     "unifiedSocialCreditCode": "91450100MAA7GCKA04",
-    "legalRepresentative": "李葱",
+    "legalRepresentative": null,
     "documentType": "税务行政处罚决定书",
     "documentNumber": "南市税一稽罚〔2026〕35号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕62号",
@@ -16227,7 +16227,7 @@
     "fineAmount": 110000.0,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-09-14",
+    "decisionDate": "2026-09-09",
     "officialPublishDate": "2026-09-14",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-17",
@@ -16240,7 +16240,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西探凯能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-10cf6babfc7930ad",
@@ -17781,7 +17781,7 @@
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": "2026-07-03",
+    "decisionDate": "2026-08-17",
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
@@ -17794,7 +17794,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局崇左市税务局稽查局税务文书送达公告_国家税务总局崇左市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“发布机关”存在冲突:保留原值“国家税务总局崇左市税务局”,新值“国家税务总局崇左市税务局稽查局”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“发布机关”存在冲突:保留原值“国家税务总局崇左市税务局”,新值“国家税务总局崇左市税务局稽查局”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-13a37f5d738a78be",
@@ -17818,7 +17818,7 @@
     "fineAmount": 300000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第一项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-07-03",
+    "decisionDate": "2026-08-17",
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
@@ -17831,7 +17831,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局崇左市税务局稽查局税务文书送达公告_国家税务总局崇左市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“发布机关”存在冲突:保留原值“国家税务总局崇左市税务局”,新值“国家税务总局崇左市税务局稽查局”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“发布机关”存在冲突:保留原值“国家税务总局崇左市税务局”,新值“国家税务总局崇左市税务局稽查局”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-a28cbf7b25b44cf0",
@@ -19964,7 +19964,7 @@
     "fineAmount": 250000.0,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": "2026-07-20",
+    "decisionDate": "2026-07-15",
     "officialPublishDate": "2026-07-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
@@ -19977,7 +19977,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告(2026)47 号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b3bb57a5303c4faba94e80c351abfebb.doc”,新值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=e62bf26af985461990c1f4bf1f1c0ab0.docx”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-07-20”,新值“2026-05-08”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b3bb57a5303c4faba94e80c351abfebb.doc”,新值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=e62bf26af985461990c1f4bf1f1c0ab0.docx”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-07-20”,新值“2026-05-08”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
   },
   {
     "id": "DOC-f6c6ea472b2ca04a",

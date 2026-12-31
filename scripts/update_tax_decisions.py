@@ -768,6 +768,10 @@ def word_unicode_body(word: bytes, table: bytes) -> str:
     if first or not 0 < count <= last or start < 426 or start + last * 2 > len(word):
         return ""
     text = word[start:start + count * 2].decode("utf-16le")
+    # Some legacy files retain deleted template text beside the final version.
+    # Never publish a merged placeholder/decision header as a case.
+    if re.search(r"\d\s*[×xX]{2,}\s*号", text[:180]):
+        return ""
     return re.sub(r"[\x00-\x08\x0e-\x1f]", " ", text.replace("\r", "\n"))
 
 
@@ -1328,6 +1332,15 @@ def extract_result(text: str) -> str:
 
 def attachment_for_doc(attachments: list[dict], doc_type: str, doc_no: str) -> dict | None:
     normalized = normalized_doc_no(doc_no)
+    # A cross-reference in a decision is not the document's own number.
+    candidates = []
+    for item in attachments:
+        header = DOC_NO_PATTERN.search(item.get("text", "")[:180])
+        if not header:
+            candidates.append(item)
+        elif normalized and normalized_doc_no(header.group("no")) == normalized:
+            return item
+    attachments = candidates
     for attachment in attachments:
         if normalized and normalized in normalized_doc_no(attachment.get("label", "")):
             return attachment
@@ -1347,6 +1360,22 @@ def attachment_for_doc(attachments: list[dict], doc_type: str, doc_no: str) -> d
 def extract_decision_date(attachment_text: str, doc_no: str, publication_date: str) -> str:
     if not attachment_text:
         return ""
+    publication = date.fromisoformat(publication_date) if publication_date else TODAY
+    footer = re.sub(r"\s+", "", attachment_text[-120:]).translate(
+        str.maketrans("〇零ＯO一二三四五六七八九", "0000123456789")
+    )
+    signed = re.search(r"(20\d{2})年(\d?十\d?|\d{1,2})月(\d?十\d?|\d{1,2})日[。*＊]*$", footer)
+    if signed:
+        def decimal(value: str) -> int:
+            if "十" not in value:
+                return int(value)
+            tens, ones = value.split("十")
+            return int(tens or "1") * 10 + int(ones or "0")
+        try:
+            stamped = date(*map(decimal, signed.groups()))
+        except ValueError:
+            return ""
+        return stamped.isoformat() if stamped <= publication else ""
     dates = []
     for match in DATE_PATTERN.finditer(attachment_text):
         try:
@@ -1357,10 +1386,8 @@ def extract_decision_date(attachment_text: str, doc_no: str, publication_date: s
             dates.append(value)
     if not dates:
         return ""
-    publication = date.fromisoformat(publication_date) if publication_date else TODAY
     eligible = [value for value in dates if value <= publication]
-    # 文书落款通常是正文中最后一个、不晚于发布日期的日期。
-    return max(eligible or dates).isoformat()
+    return max(eligible).isoformat() if eligible else ""
 
 
 def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run: bool) -> tuple[list[dict], dict]:
@@ -1445,7 +1472,9 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
             attachment = attachment_for_doc(fetched.attachments, doc_type, doc_no)
             attachment_text = compact_multiline(attachment.get("text", "")) if attachment else ""
             # 附件明确对应当前文号时，以该附件为事实与金额证据，避免同页两份文书相互串值。
-            evidence = attachment_text or block
+            evidence = attachment_text or (
+                subject_block(fetched.text, subject, subjects) if fetched.attachments else block
+            )
             amounts = extract_amounts(evidence)
             fact = extract_fact(evidence)
             result = extract_result(evidence)
@@ -1525,6 +1554,11 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
             })
             record["文书唯一ID"] = build_unique_id(record)
             record["案件组ID"] = build_group_id(record)
+            header = DOC_NO_PATTERN.search(attachment_text[:180])
+            if (attachment_ok and header and is_official_url(attachment_url)
+                    and normalized_doc_no(header.group("no")) == normalized_doc_no(doc_no)
+                    and comparison_text(subject) in comparison_text(attachment_text)):
+                record["_matched_attachment"] = True
             records.append(record)
 
     # 同一页面内按唯一 ID 去重。
@@ -1699,6 +1733,13 @@ def merge_record(existing: dict, incoming: dict) -> tuple[dict, bool]:
             if combined != old:
                 merged[field_name] = combined
                 changed = True
+        elif (field_name == "附件链接" and incoming.get("_matched_attachment")
+              and incoming_priority >= existing_priority
+              and normalized_doc_no(existing.get("决定书文号", "")) == normalized_doc_no(incoming.get("决定书文号", ""))
+              and comparison_text(existing.get("当事人名称")) == comparison_text(incoming.get("当事人名称"))):
+            merged[field_name] = new
+            append_note(merged, "已按官方附件首页文号及当事人校正附件链接。")
+            changed = True
         elif field_name == "公开完整度":
             if old != "完整文书" and new == "完整文书":
                 merged[field_name] = new
@@ -1789,6 +1830,8 @@ def sanitize_record(record: dict) -> None:
 
     # 清理由换行/连续空白差异产生的历史伪冲突备注，不影响真实值冲突记录。
     note = clean_text(record.get("备注"))
+    if clean_text(record.get("公开完整度")) == "完整文书":
+        note = re.sub(r"官方附件可下载[，,]但尚未提取到可核实的案情或金额[，,]按文号线索收录。", "", note)
     conflict_pattern = re.compile(
         r"字段“(?P<field>[^”]+)”存在冲突:保留原值“(?P<old>.*?)”[，,]"
         r"新值“(?P<new>.*?)”未静默覆盖。",
@@ -1808,6 +1851,8 @@ def sanitize_record(record: dict) -> None:
             if clean_text(item)
         }
         if field_name == "官方原文链接" and normalize_url(new) in attachment_urls:
+            return ""
+        if field_name == "附件链接" and normalize_url(new) in attachment_urls:
             return ""
         if field_name == "处理或处罚结果" and not clean_text(record.get("处理或处罚结果")):
             return ""
