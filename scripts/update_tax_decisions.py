@@ -19,6 +19,7 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import time
@@ -35,6 +36,7 @@ from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
 import requests
+import olefile
 from bs4 import BeautifulSoup
 from docx import Document
 from openpyxl import Workbook, load_workbook
@@ -752,9 +754,34 @@ def detect_page_state(status_code: int | None, text: str, error: str) -> str:
     return "内容不匹配"
 
 
+def word_unicode_body(word: bytes, table: bytes) -> str:
+    """MS-DOC §2.4.1: support a single uncompressed Unicode piece. Reject other layouts."""
+    if len(word) < 426 or word[:2] != b"\xec\xa5":
+        return ""
+    count = struct.unpack_from("<I", word, 76)[0]  # FibRgLw97.ccpText
+    offset, length = struct.unpack_from("<II", word, 418)  # fcClx / lcbClx
+    clx = table[offset:offset + length]
+    if length != 21 or len(clx) != length or clx[:5] != b"\x02\x10\0\0\0":
+        return ""
+    first, last = struct.unpack_from("<II", clx, 5)
+    start = struct.unpack_from("<I", clx, 15)[0]
+    if first or not 0 < count <= last or start < 426 or start + last * 2 > len(word):
+        return ""
+    text = word[start:start + count * 2].decode("utf-16le")
+    return re.sub(r"[\x00-\x08\x0e-\x1f]", " ", text.replace("\r", "\n"))
+
+
 def extract_binary_text(content: bytes, content_type: str, url: str) -> str:
     path = urlparse(url).path.lower()
     try:
+        if content.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
+            with olefile.OleFileIO(io.BytesIO(content)) as doc:
+                word = doc.openstream("WordDocument").read()
+                flags = struct.unpack_from("<H", word, 10)[0]
+                if flags & 0x8100:  # encrypted or obfuscated
+                    return ""
+                table = doc.openstream("1Table" if flags & 0x0200 else "0Table").read()
+                return word_unicode_body(word, table)
         if content.startswith(b"%PDF") or "pdf" in content_type or path.endswith(".pdf"):
             reader = PdfReader(io.BytesIO(content))
             return "\n".join((page.extract_text() or "") for page in reader.pages[:120])
@@ -869,6 +896,9 @@ def fetch_candidate(hit: SearchHit) -> FetchResult:
         content = response.content[:30 * 1024 * 1024]
         content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
         final_url = normalize_url(response.url)
+        if not response.ok:
+            return FetchResult(hit.url, final_url, False, response.status_code, content_type, b"", "",
+                               hit.title, detect_page_state(response.status_code, "", ""))
         if is_official_url(hit.url) and (not is_official_url(final_url) or
                 (urlparse(hit.url).path != "/" and urlparse(final_url).path == "/")):
             return FetchResult(hit.url, final_url, False, response.status_code, content_type, b"", "",
@@ -1348,6 +1378,9 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
         "records": 0,
     }
     if not fetched.ok or not fetched.text:
+        return [], audit
+    if "修订后的税务执法文书式样" in fetched.text[:100] and "目录" in fetched.text[:150]:
+        audit["skip_reason"] = "税务执法文书式样，非个案决定书"
         return [], audit
 
     attachment_corpus = "\n".join(

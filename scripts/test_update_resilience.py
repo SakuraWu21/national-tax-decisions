@@ -6,6 +6,7 @@ from __future__ import annotations
 import copy
 import gzip
 import json
+import struct
 import tempfile
 import unittest
 from datetime import date
@@ -17,6 +18,34 @@ import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_read_old_word_text_only_when_piece_bounds_are_valid(self) -> None:
+        text = "附件\r修订后的税务执法文书式样\r目录\r税务处理决定书"
+        word = bytearray(512)
+        word[:2] = b"\xec\xa5"
+        struct.pack_into("<I", word, 76, len(text))
+        struct.pack_into("<II", word, 418, 0, 21)
+        word.extend(text.encode("utf-16le"))
+        clx = struct.pack("<BIIIHIH", 2, 16, 0, len(text), 0, 512, 0)
+        body = updater.word_unicode_body(word, clx)
+        self.assertEqual(body, text.replace("\r", "\n"))
+        self.assertEqual(updater.word_unicode_body(word[:-2], clx), "")
+        self.assertEqual(updater.word_unicode_body(word, clx[:-2]), "")
+        url = "https://www.yuxi.gov.cn/example.doc"
+        result = updater.FetchResult(url, url, True, 200, "application/msword", b"", body, "", "正常")
+        rows, audit = updater.parse_fetch(updater.SearchHit(url), result, date(2026, 1, 1), False)
+        self.assertEqual(rows, [])
+        self.assertIn("式样", audit["skip_reason"])
+
+    def test_http_not_found_cannot_be_rescued_by_unrelated_attachment(self) -> None:
+        url = "https://www.chinatax.gov.cn/removed"
+        response = Mock(url=url, status_code=404, ok=False, headers={"Content-Type": "text/html"},
+                        content=b'<a href="other.pdf">PDF</a>')
+        with patch.object(updater, "new_session") as session, patch.object(updater, "fetch_attachment") as get_file:
+            session.return_value.get.return_value = response
+            result = updater.fetch_candidate(updater.SearchHit(url))
+        self.assertEqual(result.state, "页面已删除")
+        get_file.assert_not_called()
+
     def test_batch_filenames_bind_documents_to_their_own_recipients(self) -> None:
         labels = [f"企业{i}有限公司(徐税稽处〔2026〕{i}号).pdf" for i in range(1, 24)]
         body = "公告送达《税务处理决定书》\n" + "\n".join(labels)
