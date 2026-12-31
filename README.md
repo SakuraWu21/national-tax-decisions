@@ -32,6 +32,10 @@ python scripts/update_tax_decisions.py --force-full
 
 检索采用 Bing RSS、Bing HTML、百度 HTML、固定官方入口和已知税务机关公告栏目直扫，并逐条访问原页面及附件核验。程序会从历史官方原文自动扩展可直扫栏目，降低搜索引擎延迟收录造成的遗漏。第三方页面只作线索，无法找到官方原文时进入“待核验记录”。历史 Excel、CSV 与 JSON 始终增量合并，不清空旧记录。
 
+## 候选链接审计日志
+
+每次运行将候选链接核验记录追加到 `data/candidate_audit.jsonl`。超过 16 MiB 时，程序按完整行分卷，压缩并回读校验后写入 `data/candidate_audit/part-*.jsonl.gz`。读取全部历史时，先按文件名升序解压各卷，再读取当前 JSONL。工作流会一起提交新增分卷和当前日志。
+
 ## 验证
 
 ```powershell

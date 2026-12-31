@@ -56,16 +56,12 @@ jobs:
       - name: Commit changed data
         id: commit
         run: |
-          if git diff --quiet -- data public/data public/downloads public/official-attachments; then
-            echo "No generated file changes to commit."
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/全国税务处理及行政处罚决定书汇总.xlsx \
             data/全国税务处理及行政处罚决定书汇总.csv \
             data/candidate_audit.jsonl \
+            'data/candidate_audit/part-*.jsonl.gz' \
             data/retry_queue.json \
             public/data/tax-decisions.json \
             public/data/update-status.json \
@@ -74,6 +70,11 @@ jobs:
             public/official-attachments \
             public/downloads/全国税务处理及行政处罚决定书汇总.xlsx \
             public/downloads/全国税务处理及行政处罚决定书汇总.csv
+          if git diff --cached --quiet; then
+            echo "No generated file changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git commit -m "data: update tax decisions $(date +%F)"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import copy
+import gzip
 import json
 import tempfile
 import unittest
@@ -16,6 +17,41 @@ import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_audit_rotation_preserves_utf8_and_order_across_runs(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "candidate_audit.jsonl"
+            entries = [{"title": f"审计{i}"} for i in range(10)]
+            line = (json.dumps(entries[0], ensure_ascii=False) + "\n").encode()
+            with patch.object(updater, "AUDIT_PATH", path), patch.object(updater, "AUDIT_PART_BYTES", len(line) * 2):
+                updater.append_audit(entries[:2])
+                self.assertEqual(path.stat().st_size, len(line) * 2)
+                self.assertFalse(path.with_suffix("").exists())
+                updater.append_audit(entries[2:7])
+                updater.append_audit(entries[7:])
+                updater.append_audit([])
+            parts = sorted(path.with_suffix("").glob("part-*.jsonl.gz"))
+            self.assertEqual(len(parts), 4)
+            blocks = [gzip.decompress(p.read_bytes()) for p in parts] + [path.read_bytes()]
+            self.assertTrue(all(len(b) <= len(line) * 2 and b.endswith(b"\n") for b in blocks))
+            self.assertEqual([json.loads(row) for row in b"".join(blocks).splitlines()], entries)
+
+    def test_failed_audit_rotation_retains_original_and_retries_cleanly(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "candidate_audit.jsonl"
+            original = b'{"n": 1}\n' * 3
+            path.write_bytes(original)
+            with patch.object(updater, "AUDIT_PATH", path), patch.object(updater, "AUDIT_PART_BYTES", 10):
+                with patch.object(updater.os, "replace", side_effect=OSError("write failed")):
+                    with self.assertRaises(OSError):
+                        updater.append_audit([])
+                self.assertEqual(path.read_bytes(), original)
+                self.assertFalse(list(path.with_suffix("").iterdir()))
+                updater.append_audit([])
+                with self.assertRaises(ValueError):
+                    updater.append_audit([{"long": "x" * 20}])
+                self.assertEqual(path.read_bytes(), original[:9])
+                self.assertEqual(len(list(path.with_suffix("").iterdir())), 2)
+
     def test_merging_stored_copies_does_not_claim_a_new_verification(self) -> None:
         record = {"文书唯一ID": "DOC-history", "当事人名称": "测试有限公司", "文书类型": "税务处理决定书",
                   "决定书文号": "测税稽处〔2026〕1号", "最后核验日期": "2026-08-20"}

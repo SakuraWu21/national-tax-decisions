@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -50,6 +51,7 @@ DATA_DIR = ROOT / "data"
 XLSX_PATH = DATA_DIR / "全国税务处理及行政处罚决定书汇总.xlsx"
 CSV_PATH = DATA_DIR / "全国税务处理及行政处罚决定书汇总.csv"
 AUDIT_PATH = DATA_DIR / "candidate_audit.jsonl"
+AUDIT_PART_BYTES = 16 * 1024 * 1024
 RETRY_QUEUE_PATH = DATA_DIR / "retry_queue.json"
 SEED_PATH = ROOT / "config" / "seed_urls.txt"
 OFFICIAL_INDEX_PATH = ROOT / "config" / "official_indexes.txt"
@@ -1930,10 +1932,51 @@ def write_workbook(path: Path, records: list[dict], logs: list[dict]) -> None:
 
 
 def append_audit(entries: list[dict]) -> None:
+    """Keep the live JSONL small and archive complete lines in chronological order."""
     AUDIT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with AUDIT_PATH.open("a", encoding="utf-8") as handle:
-        for entry in entries:
-            handle.write(json.dumps(entry, ensure_ascii=False, sort_keys=True) + "\n")
+    additions = b"".join(
+        (json.dumps(entry, ensure_ascii=False, sort_keys=True) + "\n").encode("utf-8")
+        for entry in entries
+    )
+    size = AUDIT_PATH.stat().st_size if AUDIT_PATH.exists() else 0
+    if size + len(additions) <= AUDIT_PART_BYTES:
+        with AUDIT_PATH.open("ab") as handle:
+            handle.write(additions)
+        return
+
+    # Keep the source intact until all completed parts have been verified.
+    archive = AUDIT_PATH.with_suffix("")
+    archive.mkdir(exist_ok=True)
+    parts = sorted(archive.glob("part-*.jsonl.gz"))
+    number = int(parts[-1].name.split(".")[0].split("-")[1]) if parts else 0
+    data = (AUDIT_PATH.read_bytes() if size else b"") + additions
+    offset = 0
+    pending = []
+    while len(data) - offset > AUDIT_PART_BYTES:
+        end = data.rfind(b"\n", offset, offset + AUDIT_PART_BYTES) + 1
+        if end <= offset:
+            raise ValueError("单条审计记录超出分卷上限")
+        number += 1
+        pending.append((archive / f"part-{number:08d}.jsonl.gz", offset, end))
+        offset = end
+
+    created = []
+    temp = AUDIT_PATH.with_suffix(".tmp")
+    try:
+        temp.write_bytes(data[offset:])
+        for path, start, end in pending:
+            block = data[start:end]
+            with path.open("xb") as handle:
+                created.append(path)
+                handle.write(gzip.compress(block, compresslevel=6, mtime=0))
+            if gzip.decompress(path.read_bytes()) != block:
+                raise ValueError(f"审计分卷校验失败 {path.name}")
+        os.replace(temp, AUDIT_PATH)
+    except Exception:
+        for path in created:
+            path.unlink()
+        temp.unlink(missing_ok=True)
+        raise
 
 
 def read_json_object(path: Path, fallback: dict) -> dict:

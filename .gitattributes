@@ -1,0 +1,2 @@
+data/candidate_audit.jsonl text eol=lf
+data/candidate_audit/*.jsonl.gz binary
