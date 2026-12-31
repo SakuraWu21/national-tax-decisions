@@ -34,7 +34,44 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局无锡市税务局第一稽查局税务文书送达公告(2026年12月31日)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
+  },
+  {
+    "id": "DOC-f287b7929a801b5b",
+    "caseGroupId": "CASE-d1ddcb3c5d6cbf73",
+    "province": "广西壮族自治区",
+    "city": "南宁市",
+    "district": null,
+    "issuingAuthority": "国家税务总局南宁市税务局第二稽查局",
+    "inspectionAuthority": "国家税务总局南宁市税务局第二稽查局",
+    "partyName": "广西奎朋贸易有限公司",
+    "unifiedSocialCreditCode": "91450107MA5P7U076X",
+    "legalRepresentative": null,
+    "documentType": "税务处理决定书",
+    "documentNumber": "南市税二稽处〔2023〕29号",
+    "relatedTreatmentDocumentNumber": "南市税二稽处〔2023〕29号",
+    "relatedPenaltyDocumentNumber": null,
+    "violationFacts": null,
+    "taxTypes": null,
+    "recoveredTaxAmount": null,
+    "lateFeeAmount": null,
+    "fineAmount": null,
+    "confiscatedIncomeAmount": null,
+    "result": null,
+    "decisionDate": "2026-12-24",
+    "officialPublishDate": "2026-12-30",
+    "thirdPartyPublishDate": null,
+    "firstDiscoveredDate": "2027-01-01",
+    "lastVerifiedDate": "2027-01-01",
+    "completeness": "仅公告送达/仅文号线索",
+    "sourceLevel": "税务机关官网",
+    "verificationStatus": "已核验",
+    "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261230_446140.html",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261230561523834105.doc",
+    "backupUrl": null,
+    "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
+    "pageStatus": "附件正常",
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
   },
   {
     "id": "DOC-4e7d08e8b257569c",
@@ -71,7 +108,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第三稽查局税务文书送达公告(2026年第88号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-9254f0fe47cd9506",
@@ -108,7 +145,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局稽查局税务文书送达公告(2026年第103号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-bb153f1f8ea49aad",
@@ -236,19 +273,19 @@
     "documentNumber": "南市税一稽处〔2026〕100号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕100号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕65号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年3月20日至2026年6月11日于对你公司(地址:南宁市青秀区民族大道168号翡翠园II区御瑛轩1单元702号)2025年6月6日至2025年12月31日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 经查询中国人民银行,你公司未开立资金账户。 经查询发票备注银行账户中国银行硚口区支行 1000000686563******。 综上,你公司取得的增值税发票已被税务机关证实为虚开发票,你公司开具上述12份增值税专用发票,无货物购进记录,与受票方无实际资金往来记录。 是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,违反了根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。 经查询金税三期税收管理系统、增值税发票电子底账管理系统中显示:经查,你公司2016年起领购增值税专用发票100份,发票代码:4500152130,发票号码:01123425~01123429(5份)、01123405~01123424(20份),发票代码:4500153130,发票号码:01213669~01213693(25份)、00949899~00949923(25份)、00504522~00504546(25份)。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-06-11",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446054.html",
@@ -273,19 +310,19 @@
     "documentNumber": "南市税一稽罚〔2026〕65号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕100号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕65号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年3月20日至2026年6月11日对你公司(地址:南宁市青秀区民族大道168号翡翠园II区御瑛轩1单元702号))2025年6月6日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 经查询中国人民银行,你公司未开立资金账户。 经查询发票备注银行账户中国银行硚口区支行 1000000686563******。 综上,你公司取得的增值税发票已被税务机关证实为虚开发票,你公司开具上述12份增值税专用发票,无货物购进记录,与受票方无实际资金往来记录。 是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,违反了根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对该公司虚开增值税发票行为处以500,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-06-11",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446054.html",
@@ -293,7 +330,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西信伽联贸易有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“当事人名称”存在冲突:保留原值“广西信伽联贸易有限公司”,新值“广西霄廉贸易有限公司”未静默覆盖。"
   },
   {
     "id": "DOC-d108c0b1087d0bbd",
@@ -310,19 +347,19 @@
     "documentNumber": "南市税一稽处〔2026〕101号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕101号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕66号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年5月13日至2026年6月30日于对你公司(地址:南宁市青秀区民族大道178号昊然风景小区3号楼208号)2025年6月11日至2025年12月31日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 综上你公司开具21份增值税专用发票后走逃失联,未申报纳税,报备银行账户虚假,开具发票货物无购进记录,你公司是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。 经查询金税三期税收管理系统、增值税发票电子底账管理系统中显示:经查,你公司2016年起领购增值税专用发票100份,发票代码:4500152130,发票号码:01123425~01123429(5份)、01123405~01123424(20份),发票代码:4500153130,发票号码:01213669~01213693(25份)、00949899~00949923(25份)、00504522~00504546(25份)。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-06-30",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446053.html",
@@ -347,19 +384,19 @@
     "documentNumber": "南市税一稽罚〔2026〕66号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕101号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕66号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "(二)你公司存在虚开增值税专用发票问题 综上你公司开具21份增值税专用发票后走逃失联,未申报纳税,报备银行账户虚假,开具发票货物无购进记录,你公司是在无真实货物交易情况下,为他人开具与实际经营业务情况不符的增值税专用发票,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,你公司虚开发票违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对该公司虚开增值税发票行为处以500,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-06-30",
     "officialPublishDate": "2026-12-29",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-12-29",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446053.html",
@@ -1181,7 +1218,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第一稽查局税务文书送达公告(2026年第133号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ee686b12b2f79adc",
@@ -1218,7 +1255,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第一稽查局税务文书送达公告(2026年第133号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f8855cfbfb89deb8",
@@ -1255,7 +1292,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局无锡市税务局第一稽查局税务文书送达公告(2026年12月29日)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1d6dc950a63cbd5d",
@@ -1292,7 +1329,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局无锡市税务局第一稽查局税务文书送达公告(2026年12月29日)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-21c15e04e76a8f83",
@@ -1329,7 +1366,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告〔2026〕119号)",
     "pageStatus": "附件正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-146dcfb87007af1f",
@@ -1366,7 +1403,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第二稽查局税务文书送达公告(2026年第152号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-011259ef60a1c011",
@@ -1403,7 +1440,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第二稽查局税务文书送达公告(2026年第152号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-21b13a49f8cd3d07",
@@ -1440,7 +1477,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-fa8bb8ea39861907",
@@ -1477,7 +1514,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-c4638f4c5771d569",
@@ -1514,7 +1551,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b504ef2587ea6a32",
@@ -1551,7 +1588,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-751b4d2be4076a88",
@@ -1588,7 +1625,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-98133a2f155ca688",
@@ -1625,7 +1662,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-cd88082d554a26f6",
@@ -1662,7 +1699,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第115号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-26dfac3668346f58",
@@ -1699,7 +1736,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局南通市税务局稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-73168378ec5a0c35",
@@ -1736,7 +1773,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局南通市税务局稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a27349f9287b5995",
@@ -1773,7 +1810,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达新北区西夏墅晓忠机械加工厂《税务处理决定书》的公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a7fdc9ef7c143dc5",
@@ -1810,7 +1847,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第一稽查局税务文书送达公告(2026年第132号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b132e8ba50f2dddb",
@@ -1921,7 +1958,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达常州海造信纺织有限公司《税务处理决定书》的公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-bfa2d6722b61c754",
@@ -1958,7 +1995,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1a924313a0e6e788",
@@ -1995,7 +2032,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-fe93288f76fc3de4",
@@ -2032,7 +2069,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-5e660dce835a45af",
@@ -2069,7 +2106,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-5fc0fa371fff5de9",
@@ -2180,7 +2217,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局稽查局税务文书送达公告(2026年第97号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ab8dfcc6596ae138",
@@ -2291,7 +2328,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达常州华金金属材料有限公司《税务处理决定书》《税务行政处罚决定书》的公告",
     "pageStatus": "正常",
-    "notes": "处理文书中的处罚结果串值已根据官方附件清除。"
+    "notes": "处理文书中的处罚结果串值已根据官方附件清除。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-c21e438fb90668b4",
@@ -2328,7 +2365,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达常州华金金属材料有限公司《税务处理决定书》《税务行政处罚决定书》的公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-d0f79c6b568b09d8",
@@ -2365,7 +2402,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a7f7d23d1cbb5224",
@@ -2402,7 +2439,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局淮安市税务局第一稽查局税务文书送达公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0e13e6f77f6d79ff",
@@ -2439,7 +2476,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局稽查局税务文书送达公告(2026年第97号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1270ac16d8d1eaeb",
@@ -2476,7 +2513,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局稽查局税务文书送达公告(2026年第97号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1a3f7de25f81d19e",
@@ -2513,7 +2550,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第一稽查局税务文书送达公告(2026年第130号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b621bc32058da4b9",
@@ -2550,7 +2587,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第113号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-9f6ee44c129f5471",
@@ -2587,7 +2624,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第113号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-8e65fb74bb6a17ae",
@@ -2624,7 +2661,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局常州市税务局第一稽查局关于送达常州百里登纺织有限公司《税务处理决定书》的公告",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-805692e6fed73279",
@@ -2661,7 +2698,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局无锡市税务局第二稽查局税务文书送达公告(2026年12月22日)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-3a9628e408829967",
@@ -2698,7 +2735,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第二稽查局税务文书送达公告(2026年第104号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-7c882013d8be6158",
@@ -2735,7 +2772,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局苏州市税务局第三稽查局税务文书送达公告(2026年第87号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-9438203ace264c69",
@@ -2772,7 +2809,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局泰州市税务局第二稽查局关于送达税务处理决定书的公告(泰州鑫跃庆利商贸有限公司)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ff597f77fdf690c2",
@@ -2809,7 +2846,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告〔2026〕117号)",
     "pageStatus": "附件正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f2c14d5c0affe09c",
@@ -3364,7 +3401,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局连云港市税务局第二稽查局税务处理决定书送达公告",
     "pageStatus": "附件正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a4be958281a7c7d4",
@@ -4030,7 +4067,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-198d3c090f7ff0b7",
@@ -4067,7 +4104,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-e48306390cfc346e",
@@ -4104,7 +4141,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0fadd5b4734d1dc1",
@@ -4141,7 +4178,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-d8ab17d986894816",
@@ -4178,7 +4215,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-516a6c5004f52e2f",
@@ -4215,7 +4252,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-60654d00bbebc02c",
@@ -4252,7 +4289,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0c9e60ecf28c423a",
@@ -4289,7 +4326,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f79aa9682c22b9dc",
@@ -4326,7 +4363,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-bc0818005057a905",
@@ -4363,7 +4400,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-b1bf666dd33ec183",
@@ -4400,7 +4437,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-d433f4094823a292",
@@ -4437,7 +4474,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-082f0ce5bbead5ed",
@@ -4474,7 +4511,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1a77c981a2ee6b0f",
@@ -4511,7 +4548,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f18c1dce81d7ae7e",
@@ -4548,7 +4585,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-2110cf85c23f9ccf",
@@ -4585,7 +4622,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-528d37801c6c03c8",
@@ -4622,7 +4659,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-4491af2eeb47a5c5",
@@ -4659,7 +4696,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-33ee4ae5d5c203c4",
@@ -4696,7 +4733,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-dd6915cba5c45b87",
@@ -4733,7 +4770,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-89c2dcd4ed59ee32",
@@ -4770,7 +4807,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-e9f054661de412ad",
@@ -4807,7 +4844,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-1ef8d84a7d6c7d54",
@@ -4844,7 +4881,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局徐州市税务局稽查局关于送达《税务处理决定书》的公告",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-04ed0be1d0ce1d0f",
@@ -5029,7 +5066,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-a55e546327e86c34",
@@ -5066,7 +5103,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-16dbb907ec171179",
@@ -7582,7 +7619,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西京固投资有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-86cf3bbca45eaec6",
@@ -7619,7 +7656,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西京固投资有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-99c48e0575bf4fc4",
@@ -7636,19 +7673,19 @@
     "documentNumber": "南市税三稽处〔2026〕58号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕58号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕45号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:广西壮族自治区南宁市良庆区公平二街31号)2024年12月31日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述43份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述43份增值税普通发票为虚开发票,虚开发票金额4712426.20元,税额51939.80元,价税合计4764366.00元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443814.html",
@@ -7673,19 +7710,19 @@
     "documentNumber": "南市税三稽罚〔2026〕45号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕58号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕45号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:广西壮族自治区南宁市良庆区公平二街31号)2024年12月31日至2025年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述43份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以480,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 480000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443814.html",
@@ -7784,19 +7821,19 @@
     "documentNumber": "南市税三稽处〔2026〕60号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕60号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕47号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号办公B02“商务秘书企业(南宁舟云商务秘书有限公司)托管”)2023年12月19日至2024年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述86份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述86份增值税普通发票为虚开发票,虚开发票金额9671163.03元,税额332.67元,价税合9671495.70元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443801.html",
@@ -7821,19 +7858,19 @@
     "documentNumber": "南市税三稽罚〔2026〕47号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕60号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕47号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号办公B02“商务秘书企业(南宁舟云商务秘书有限公司)托管”)2023年12月19日至2024年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述86份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以500,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443801.html",
@@ -7858,19 +7895,19 @@
     "documentNumber": "南市税三稽处〔2026〕64号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕64号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕51号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区坛兴路27号魅力之城2号楼107号)2024年12月31日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述16份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述16份增值税普通发票为虚开发票,虚开发票金额4304364.37元,税额43043.63元,价税合计4347408.00元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443815.html",
@@ -7895,19 +7932,19 @@
     "documentNumber": "南市税三稽罚〔2026〕51号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕64号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕51号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区坛兴路27号魅力之城2号楼107号)2024年12月31日至2025年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述16份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以430,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 430000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443815.html",
@@ -7932,19 +7969,19 @@
     "documentNumber": "南市税三稽处〔2026〕57号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕57号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕44号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:南宁市良庆区五象大道349号恒大绿洲74号楼一层102号铺面)2024年10月12日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述28份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述28份增值税普通发票为虚开发票,发票金额3,766,547.01元,税额37,898.49元,价税合计3,804,445.50元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443791.html",
@@ -7969,19 +8006,19 @@
     "documentNumber": "南市税三稽罚〔2026〕44号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕57号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕44号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:南宁市良庆区五象大道349号恒大绿洲74号楼一层102号铺面)2024年10月12日至2025年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述28份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以380,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 380000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
     "decisionDate": null,
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443791.html",
@@ -8006,19 +8043,19 @@
     "documentNumber": "南市税三稽处〔2026〕62号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕62号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕49号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区金良路30号广西民华跨境电商产业园1号楼3层303-107号)2024年11月7日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述20份增值税专用发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述20份增值税专用发票为虚开发票,虚开发票金额5769202.94元,税额749996.41元,价税合计6519199.35元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443810.html",
@@ -8043,19 +8080,19 @@
     "documentNumber": "南市税三稽罚〔2026〕49号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕62号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕49号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区金良路30号广西民华跨境电商产业园1号楼3层303-107号)2024年11月7日至2025年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述20份增值税专用发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以500,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 500000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443810.html",
@@ -8080,19 +8117,19 @@
     "documentNumber": "南市税三稽处〔2026〕51号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕51号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕38号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号办公B02(南宁舟云商务秘书有限公司托管))2023年12月25日至2024年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述9份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述9份增值税普通发票为虚开发票,虚开发票金额432,998.73元,税额4,329.99元,价税合计437,328.72元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443811.html",
@@ -8117,19 +8154,19 @@
     "documentNumber": "南市税三稽罚〔2026〕38号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕51号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕38号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号办公B02(南宁舟云商务秘书有限公司托管))2023年12月25日至2024年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述9份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《国家税务总局广西壮族自治区税务局关于修订<广西壮族自治区税务行政处罚裁量基准>的公告》(国家税务总局广西壮族自治区税务局公告2023年第1号)第38项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以100,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 100000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443811.html",
@@ -8154,19 +8191,19 @@
     "documentNumber": "南市税三稽处〔2026〕52号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕52号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕39号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区盘歌路8号大唐国际中心三层338号商铺)2024年12月12日至2025年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述27份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述27份增值税普通发票为虚开发票,虚开发票金额1,839,394.46元,税额18,393.94元,价税合计1,857,788.40元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443804.html",
@@ -8191,19 +8228,19 @@
     "documentNumber": "南市税三稽罚〔2026〕39号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕52号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕39号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区盘歌路8号大唐国际中心三层338号商铺)2024年12月12日至2025年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述27份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《中南区域税务行政处罚裁量基准》(广东省税务局 河南省税务局 湖北省税务局 湖南省税务局 广西壮族自治区税务局 海南省税务局 深圳市税务局2023年第5号公告发布)第45项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以200,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 200000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443804.html",
@@ -8248,7 +8285,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西涵捷会建筑劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0d646ee0ec0efd8b",
@@ -8285,7 +8322,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西涵捷会建筑劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-8924206302039be2",
@@ -8376,19 +8413,19 @@
     "documentNumber": "南市税三稽处〔2026〕53号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕53号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕40号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号B41)2020年4月26日至2024年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 综上,你公司已走逃(失联),开具上述1份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二 十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二十一条第一款、第二款第(一)项的规定,认定你公司开具上述1份增值税普通发票为虚开发票,虚开发票发票金额165346.53元,税额1653.47元,价税合计167000.00元。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443813.html",
@@ -8413,19 +8450,19 @@
     "documentNumber": "南市税三稽罚〔2026〕40号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕53号",
     "relatedPenaltyDocumentNumber": "南市税三稽罚〔2026〕40号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局于2026年6月17日至2026年9月17日对你公司(地址:中国(广西)自由贸易试验区南宁片区五象大道401号南宁航洋信和广场3号楼十五层1503号B41)2020年4月26日至2024年12月31日期间的涉税情况进行检查,你公司存在违法事实及处罚决定如下: 综上,你公司已走逃(失联),开具上述1份增值税普通发票,无资金收付记录,不进行纳税申报,上述行为属于开具与实际经营业务情况不符的增值税发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第二 十一条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第764号修改)第三十五条第一款的规定,上述违法行为符合《国家税务总局广西壮族自治区税务局关于修订<广西壮族自治区税务行政处罚裁量基准>的公告》(国家税务总局广西壮族自治区税务局公告2023年第1号)第38项规定的“严重”裁量阶次适用条件,对你公司虚开发票行为处以100,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 100000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-09-17",
     "officialPublishDate": "2026-11-25",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-11-25",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202611/t20261125_443813.html",
@@ -8470,7 +8507,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西紫色光媚广告有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-be617950d6d09427",
@@ -8507,7 +8544,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西紫色光媚广告有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-05f553c6de33dc52",
@@ -8618,7 +8655,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西邂挺逅劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ce405fc389f1575c",
@@ -8655,7 +8692,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西邂挺逅劳务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-7f4555bf1f09b410",
@@ -8692,7 +8729,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西闲来晃晃旅行社有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-790bddf433a11e55",
@@ -8729,7 +8766,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第四稽查局税务文书送达公告(广西闲来晃晃旅行社有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-c3e7af0a07116245",
@@ -9025,7 +9062,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第二稽查局税务文书送达公告(2026年第138号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-8401dcd41ff8bfb2",
@@ -9432,7 +9469,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局河池市税务局第二稽查局税务文书送达公告(河市税二稽公告〔2026〕88号)_国家税务总局河池市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-3dcbcb23b339ee31",
@@ -9469,7 +9506,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局河池市税务局第二稽查局税务文书送达公告(河市税二稽公告〔2026〕88号)_国家税务总局河池市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-eec337c87261de5b",
@@ -9876,7 +9913,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局无锡市税务局稽查局税务文书送达公告(2026年11月11日)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-5e18b161eceb7859",
@@ -12614,7 +12651,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第79号)",
     "pageStatus": "正常",
-    "notes": "字段“官方原文链接”存在冲突:保留原值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_2892_713564.html”,新值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_1715_713565.html”未静默覆盖。"
+    "notes": "字段“官方原文链接”存在冲突:保留原值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_2892_713564.html”,新值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_1715_713565.html”未静默覆盖。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-63046823c10ecf1b",
@@ -12651,7 +12688,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第三稽查局关于税务文书送达的公告(2026年第79号)",
     "pageStatus": "正常",
-    "notes": "字段“官方原文链接”存在冲突:保留原值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_2892_713564.html”,新值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_1715_713565.html”未静默覆盖。"
+    "notes": "字段“官方原文链接”存在冲突:保留原值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_2892_713564.html”,新值“http://dalian.chinatax.gov.cn/art/2026/10/23/art_1715_713565.html”未静默覆盖。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-da819712633482f8",
@@ -12779,14 +12816,14 @@
     "documentNumber": "南市税一稽处〔2026〕68号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕68号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕40号",
-    "violationFacts": "经我局于2026年1月29日至2026年4月9日对你公司(广西壮族自治区南宁市青秀区金湖路63号金源·现代城1345号B-71)2022年2月14日至2023年7月31日期间的涉税情况进行了检查,你公司存在违法事实及处罚决定如下: 经查询,你公司2022年2月14日至2023年7月31日取得发票15份,其中增值税专用发票14份,金额17278171.68元,税额2246162.32元,价税合计19524334.00元; 国家税务总局重庆市税务局第二稽查局证实你公司向重庆桃之供应链有限公司开具的发票为虚开发票 经查询你公司在税务机关报备的银行账户资金流水信息,发现: 上述行为属于为他人开具与实际经营业务情况不符的增值税专用发票,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十二条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第三十七条第一款的规定,行为符合《国家税务总局广西壮族自治区税务局关于发布<广西壮族自治区税务行政处罚裁量基准>的公告》(国家税务总局广西壮族自治区税务局公告2020年第8号)第38项规定的“特别严重”裁量阶次适用条件,对你公司虚开发票行为处以110000.00元的罚款。",
+    "violationFacts": "我局于2026年1月29日至2026年4月9日对你公司(广西壮族自治区南宁市青秀区金湖路63号金源·现代城1345号B-71)2022年2月14日至2023年7月31日期间的涉税情况进行了检查,违法事实及处理决定如下: 经查询,你公司2022年2月14日至2023年7月31日取得发票15份,其中:增值税专用发票14份,金额17278171.68元,税额2246162.32元,价税合计19524334.00元; 国家税务总局重庆市税务局第二稽查局证实你公司向重庆桃之供应链有限公司开具的发票为虚开发票 经查询你公司在税务机关报备的银行账户(中国工商银行2102103409300073404******)资金流水信息(中国工商银行2102103409300073404),发现: 上述行为属于为他人开具与实际经营业务情况不符的增值税专用发票,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十二条第一款、第二款第(一)项的规定,属于虚开发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十二条第一款、第二款第(一)项的规定,认定你公司开具63份增值税专用发票为虚开发票,合计金额6099939.00元,税额792992.07元,价税合计6892931.07元。",
     "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": "到期不缴纳罚款,我局依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": null,
+    "decisionDate": "2026-04-09",
     "officialPublishDate": "2026-10-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-10-20",
@@ -12799,7 +12836,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西维杰能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“主要违法事实”已根据官方附件重新解析。"
   },
   {
     "id": "DOC-def81dc34b5e89f7",
@@ -14982,7 +15019,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局泰州市税务局第一稽查局税务文书公告送达(泰兴市康博医疗器械有限公司)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-998a962c3eed180e",
@@ -15019,7 +15056,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局江苏省税务局网站 通知公告 国家税务总局泰州市税务局第一稽查局税务文书公告送达(泰兴市康博医疗器械有限公司)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-f70a12fbf86901c2",
@@ -15981,7 +16018,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局大连市税务局 通知公告 国家税务总局大连市税务局第二稽查局税务文书送达公告(2026年第86号)",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-ae5c1ba29d612c6a",
@@ -16141,24 +16178,24 @@
     "inspectionAuthority": "国家税务总局南宁市税务局第一稽查局",
     "partyName": "广西探凯能源有限公司",
     "unifiedSocialCreditCode": "91450100MAA7GCKA04",
-    "legalRepresentative": null,
+    "legalRepresentative": "李葱",
     "documentType": "税务处理决定书",
     "documentNumber": "南市税一稽处〔2026〕62号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕62号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕35号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于对你公司(地址:广西壮族自治区南宁市青秀区金湖路63号金源·现代城2243号F-07)2022年2月16日至2023年07月1日期间的涉税情况进行了检查,2025年3月12日至2026年32月9日对你公司(地址:南宁市江南区五一中路12号兴和苑523号)2016年1月1日至2016年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 发票代码4500221130,发票号码02338297~02338322(26份)、02338353~02338356(4份),货物名称为*其他化学制品*工业用裂解碳九,数量为825吨,金额5,998,556.40元,税额779,812.20元,价税合计6,778,368.60元,已经被国家税务总局重庆市税务局第二稽查局确认为虚开发票。 经查询你公司中国工商银行账户资金明细(账号:2102104109300******),发现你公司于2022年4月19日至6月27日共转账10,296,010.00元给山东华油盛润石油销售有限公司; 综上,你公司开具的60份增值税专用发票,进销货物品名或数量不符,与下游企业无资金往来,上述行为属于开具与实际经营业务情况不符的增值税专用发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开增值税专用发票行为。 (二)你公司存在虚开增值税专用发票问题 经查询增值税防伪税控系统增值税专用发票物品明细认证查询:广西霄廉贸易有限公司经查,你公司2016年1月~12月未向税务机关认证并申报抵扣过增值税专用发票。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2025-03-26",
     "officialPublishDate": "2026-09-14",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-17",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
@@ -16178,16 +16215,16 @@
     "inspectionAuthority": "国家税务总局南宁市税务局第一稽查局",
     "partyName": "广西探凯能源有限公司",
     "unifiedSocialCreditCode": "91450100MAA7GCKA04",
-    "legalRepresentative": null,
+    "legalRepresentative": "李葱",
     "documentType": "税务行政处罚决定书",
     "documentNumber": "南市税一稽罚〔2026〕35号",
     "relatedTreatmentDocumentNumber": "南市税一稽处〔2026〕62号",
     "relatedPenaltyDocumentNumber": "南市税一稽罚〔2026〕35号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "经我局对你公司(地址:广西壮族自治区南宁市青秀区金湖路63号金源·现代城2243号F-07)2022年2月16日至2023年07月1日期间的涉税情况进行了检查,你公司存在违法事实及处罚决定如下: (二)你公司存在虚开增值税专用发票问题 发票代码4500221130,发票号码02338297~02338322(26份)、02338353~02338356(4份),货物名称为*其他化学制品*工业用裂解碳九,数量为825吨,金额5,998,556.40元,税额779,812.20元,价税合计6,778,368.60元,已经被国家税务总局重庆市税务局第二稽查局确认为虚开发票。 经查询你公司中国工商银行账户资金明细(账号:2102104109300******),发现你公司于2022年4月19日至6月27日共转账10,296,010.00元给山东华油盛润石油销售有限公司; 综上,你公司开具的60份增值税专用发票,进销货物品名或数量不符,与下游企业无资金往来,上述行为属于开具与实际经营业务情况不符的增值税专用发票行为,违反了《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第二十一条第一款、第二款第(一)项的规定,属于虚开增值税专用发票行为。 根据《中华人民共和国发票管理办法》(财政部令第6号发布,国务院令第709号修改)第三十七条第一款的规定,你公司虚开发票行为符合《国家税务总局广西壮族自治区税务局关于发布<广西壮族自治区税务行政处罚裁量基准>的公告》(国家税务总局广西壮族自治区税务局公告2020年第8号)第38项规定的“特别严重”裁量阶次适用条件,对你公司虚开发票行为处以110,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 110000.0,
     "confiscatedIncomeAmount": null,
     "result": null,
     "decisionDate": "2026-09-14",
@@ -16195,7 +16232,7 @@
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-09-17",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
@@ -16203,7 +16240,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西探凯能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。"
   },
   {
     "id": "DOC-10cf6babfc7930ad",
@@ -16573,7 +16610,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-0f6998678086ddc6",
@@ -16610,7 +16647,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-09e21b178ca8c73b",
@@ -16647,7 +16684,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-6faa8e91d2d01cfc",
@@ -17737,19 +17774,19 @@
     "documentNumber": "崇市税稽处〔2026〕9号",
     "relatedTreatmentDocumentNumber": "崇市税稽处〔2026〕9号",
     "relatedPenaltyDocumentNumber": "崇市税稽罚〔2026〕4号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年2月6日至2026年7月3日对你公司[地址:崇左市江州区新城路西方段南侧(阳光名邸)第5栋104号]2025年6月12日至2025年12月31日涉税情况进行检查,你公司存在的违法事实及对你公司的处理决定和依据如下: 经查询金税系统显示,你公司2025年6月12日至2025年12月31日无取得增值税专用发票、增值税普通发票的记录。 证据三(1):未申报户查询,内容为检查组在金税系统查询广西崇左宜瑞达物资有限公司检查所属期内未申报明细,用于证明你公司自成立以来未申报任何税费,无应征信息。 经查,你公司未向主管税务机关报备相关银行存款账户; 综上,你公司已走逃(失联),在没有实际生产经营,与受票方企业无资金往来,也没有外购或委托加工开具发票所列货物的情况下,开具上述3份增值税电子专用发票的行为属于开具与实际经营业务情况不符的行为,违反了《中华人民共和国发票管理办法》(中华人民共和国国务院令第764号修订)第二十一条第二款第一项的规定,属于虚开发票行为,虚开发票代码为254520000000,发票号码为68232791、68232796、68242703,虚开发票金额合计2,769,823.01元,税额合计360,076.99元,价税合计3,129,900.00元。 (一)你公司开具与实际经营业务情况不符的增值税电子专用发票3份,开具发票金额合计2,769,823.01元,税额合计360,076.99元,价税合计3,129,900.00元的行为,违反了《中华人民共和国发票管理办法》(中华人民共和国国务院令第764号修订)第二十一条第二款第一项的规定,是虚开发票的行为。 (二)根据《中华人民共和国发票管理办法》(国务院令第764号修订)第三十五条第一款的规定,对你公司虚开发票的行为,将进行处罚,对处罚另行文处理。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
     "result": null,
-    "decisionDate": null,
+    "decisionDate": "2026-07-03",
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/chongzuo/xxgk_15621/swjcgg/202608/t20260820_438837.html",
@@ -17774,19 +17811,19 @@
     "documentNumber": "崇市税稽罚〔2026〕4号",
     "relatedTreatmentDocumentNumber": "崇市税稽处〔2026〕9号",
     "relatedPenaltyDocumentNumber": "崇市税稽罚〔2026〕4号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2026年2月6日至2026年7月3日对你公司[地址:崇左市江州区新城路西方段南侧(阳光名邸)第5栋104号]2025年6月12日至2025年12月31日涉税情况进行检查,你公司存在的违法事实及对你公司的处罚决定和依据如下: 经查询金税系统显示,你公司2025年6月12日至2025年12月31日无取得增值税专用发票、增值税普通发票的记录。 证据三(1):未申报户查询,内容为检查组在金税系统查询广西崇左宜瑞达物资有限公司检查所属期内未申报明细,用于证明你公司自成立以来未申报任何税费,无应征信息。 经查,你公司未向主管税务机关报备相关银行存款账户; 综上,你公司已走逃(失联),在没有实际生产经营,与受票方企业无资金往来,也没有外购或委托加工开具发票所列货物的情况下,开具上述3份增值税电子专用发票的行为属于开具与实际经营业务情况不符的行为,违反了《中华人民共和国发票管理办法》(中华人民共和国国务院令第764号修订)第二十一条第二款第一项的规定,属于虚开发票行为,虚开发票代码为254520000000,发票号码为68232791、68232796、68242703,虚开发票金额合计2,769,823.01元,税额合计360,076.99元,价税合计3,129,900.00元。 (一)你公司开具与实际经营业务情况不符的增值税电子专用发票3份,开具发票金额合计2,769,823.01元,税额合计360,076.99元,价税合计3,129,900.00元的行为,违反了《中华人民共和国发票管理办法》(中华人民共和国国务院令第764号修订)第二十一条第二款第一项的规定,是虚开发票的行为。 (二)根据《中华人民共和国发票管理办法》(国务院令第764号修订)第三十五条第一款以及《国家税务总局广东省税务局 国家税务总局河南省税务局 国家税务总局湖北省税务局 国家税务总局湖南省税务局 国家税务总局广西壮族自治区税务局 国家税务总局海南省税务局 国家税务总局深圳市税务局关于发布<中南区域税务行政处罚裁量基准>的公告》(国家税务总局广东省税务局 国家税务总局河南省税务局等税务局公告2023年第5号)附件《中南区域税务行政处罚裁量基准》第45项之规定,你公司虚开发票的金额在100万元以上(不含本数)500万元以下,对你公司虚开发票的行为处300,000.00元的罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 300000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
-    "decisionDate": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第一项规定,每日按罚款数额的百分之三加处罚款。",
+    "decisionDate": "2026-07-03",
     "officialPublishDate": "2026-08-19",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/chongzuo/xxgk_15621/swjcgg/202608/t20260820_438837.html",
@@ -19920,19 +19957,19 @@
     "documentNumber": "嘉税一稽罚〔2026〕93号",
     "relatedTreatmentDocumentNumber": null,
     "relatedPenaltyDocumentNumber": "嘉税一稽罚〔2026〕93号",
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于2024年4月1日至2026年5月8日对你单位(地址:浙江省嘉兴市平湖市新埭镇平湖国际进口商品城欧情商业街2幢2号214室)2019年1月1日至2019年12月31日向浙江光俊实业发展有限公司开具5份增值税专用发票情况进行了检查,你单位存在违法事实及处罚决定如下: 你单位存在走逃失联不履行纳税申报义务等行为,根据《国家税务总局关于走逃(失联)企业开具增值税专用发票认定处理有关问题的公告》(国家税务总局2016年第76号公告)、《国家税务总局关于走逃(失联)涉嫌虚开增值税专用发票检查问题的通知》(税总发〔2016〕172号)的有关规定,认定你单位为走逃(失联)企业,上述发票应定性为虚开发票。 根据《中华人民共和国发票管理办法》(国务院令第764 号)第二十一条第一项“为他人、为自己开具与实际经营业务情况不符的发票”的规定,你单位上述虚开发票行为,属于为他人开具与实际经营业务情况不符的发票。 根据《中华人民共和国发票管理办法》(中华人民共和国国务院令第764号)第三十五条,我局决定对你单位虚开增值税专用发票行为处以250000.00元罚款。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
-    "fineAmount": null,
+    "fineAmount": 250000.0,
     "confiscatedIncomeAmount": null,
-    "result": null,
+    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
     "decisionDate": "2026-07-20",
     "officialPublishDate": "2026-07-20",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-20",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://zhejiang.chinatax.gov.cn/art/2026/7/20/art_17803_657685.html",
@@ -19940,7 +19977,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告(2026)47 号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b3bb57a5303c4faba94e80c351abfebb.doc”,新值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=e62bf26af985461990c1f4bf1f1c0ab0.docx”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“附件链接”存在冲突:保留原值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b3bb57a5303c4faba94e80c351abfebb.doc”,新值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=e62bf26af985461990c1f4bf1f1c0ab0.docx”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-07-20”,新值“2026-05-08”未静默覆盖。"
   },
   {
     "id": "DOC-f6c6ea472b2ca04a",
@@ -21807,14 +21844,14 @@
     "documentNumber": "嘉税一稽处〔2026〕10号",
     "relatedTreatmentDocumentNumber": "嘉税一稽处〔2026〕10号",
     "relatedPenaltyDocumentNumber": "嘉税一稽罚〔2026〕11号",
-    "violationFacts": "我局于2025年6月23日至2025年9月9日对你单位(地址:浙江省嘉兴市嘉善县魏塘街道南星路65弄89号三楼302室)2024年1月1日至2024年12月31日纳税情况进行了检查,你单位存在违法事实及处罚决定如下: 经检查,查明你单位存在下述违法事实: 违法事实一:经查,2024年期间,你单位股东向你单位净借款合计8545846.41元,该笔借款在纳税年度终了后既未归还,又未用于企业生产经营。 违法事实二:你单位无偿借款给股东13296707.88元,但你单位未按金融服务视同销售申报利息收入,按照2024年贷款市场报价利率计算,利息收入金额应为41630.78元。 违法事实一:根据上述违法事实和证据,你单位少代扣代缴利息、股息、红利所得”个人所得税1709169.28元。 违法事实二:根据上述违法事实和证据,你单位少缴增值税2497.84元,少缴城市维护建设税62.45元。 根据《中华人民共和国税收征收管理法》第六十三条第一款,《财政部 国家税务总局关于全面推开营业税改征增值税试点的通知》附件1《营业税改征增值税试点实施办法》第十四条第一款、第四十四条的规定,个人投资者从其投资企业无偿借款,应视同公司无偿提供贷款服务,上述违法行为已构成偷税。 违法事实一:根据《中华人民共和国税收征收管理法》第六十九条规定,我局决定对你单位少代扣代缴个人所得税款1709169.28元处以两倍的罚款计3418338.56元。 违法事实二:根据《中华人民共和国税收征收管理法》第六十三条第一款规定,我局决定对你单位所偷税款2560.29元处以百分之五十的罚款计1280.15元。",
+    "violationFacts": "我局于2025年6月23日至2025年9月9日对你单位(地址:浙江省嘉兴市嘉善县魏塘街道南星路65弄89号三楼302室)2024年1月1日至2024年12月31日纳税情况进行了检查,违法事实及处理决定如下: 经检查,查明你单位存在下述违法事实: 违法事实一:经查,2024年期间,你单位股东向你单位净借款合计8545846.41元,该笔借款在纳税年度终了后既未归还,又未用于企业生产经营。 违法事实二:你单位无偿借款给股东13296707.88元,但你单位未按金融服务视同销售申报利息收入,按照2024年贷款市场报价利率计算,利息收入金额应为41630.78元。 违法事实一:根据上述违法事实和证据,你单位少代扣代缴利息、股息、红利所得”个人所得税1709169.28元。 违法事实二:根据上述违法事实和证据,你单位少缴增值税2497.84元,少缴城市维护建设税62.45元。 根据《中华人民共和国税收征收管理法》第六十三条第一款,《财政部 国家税务总局关于全面推开营业税改征增值税试点的通知》附件1《营业税改征增值税试点实施办法》第十四条第一款、第四十四条的规定,个人投资者从其投资企业无偿借款,应视同公司无偿提供贷款服务,上述违法行为已构成偷税。",
     "taxTypes": "增值税、个人所得税、城市维护建设税",
-    "recoveredTaxAmount": null,
+    "recoveredTaxAmount": 1711729.58,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
-    "result": "到期不缴纳罚款,我局可依照《中华人民共和国行政处罚法》第七十二条第一款第(一)项规定,每日按罚款数额的百分之三加处罚款。",
-    "decisionDate": null,
+    "result": "根据《中华人民共和国税收征收管理法》第六十九条、《中华人民共和国个人所得税法》第一条、第二条、第三条、第六条、第九条(扣缴义务人)的规定,以及《财政部 国家税务总局关于规范个人投资者个人所得税征收管理的通知》(财税〔2003〕158)第二条的规定,责令你单位补扣补缴“利息、股息、红利所得”个人所得税1709169.28元。",
+    "decisionDate": "2025-09-09",
     "officialPublishDate": "2026-01-23",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-24",
@@ -21827,7 +21864,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务处理决定书》、《税务行政处罚决定书》、《纳税信用修复告知书》的公告(嘉税一稽公告(2026)2号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“主要违法事实”已根据官方附件重新解析。 字段“涉及税种”存在冲突:保留原值“增值税、个人所得税、城市维护建设税”,新值“增值税、个人所得税、城市维护建设税、教育费附加、地方教育附加”未静默覆盖。 字段“处理或处罚结果”已根据官方附件重新解析。"
   },
   {
     "id": "DOC-316338f630372c72",
