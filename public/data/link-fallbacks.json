@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:54:20+08:00",
+  "generatedAt": "2027-01-01T08:58:40+08:00",
   "attachments": {
     "DOC-00a68de121cba3ec": {
       "originalUrl": "https://guangxi.chinatax.gov.cn/hechi/tzgg_15562/tzgg_15563/202608/P020260826372789211836.doc",
@@ -249,17 +249,17 @@
       "message": "已从官方地址核验并保留原始附件。"
     },
     "DOC-09a09ca1e00b2e97": {
-      "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf",
+      "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc",
       "sourcePageUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
       "linkType": "attachment",
-      "status": "cached",
-      "checkedAt": "2027-01-01T08:51:20+08:00",
+      "status": "cached_previous",
+      "checkedAt": "2027-01-01T01:36:31+08:00",
       "statusCode": 200,
-      "contentType": "application/pdf",
-      "cachedUrl": "/official-attachments/2f28a7f25909ec1dd65a.pdf",
-      "sha256": "1c6336974a2ae219ccefc55ffa4a5cfbd7adc1f1ba89b3139b26c2a5e7aafb56",
-      "bytes": 48697,
-      "message": "已从官方地址核验并保留原始附件。"
+      "contentType": "application/msword",
+      "cachedUrl": "/official-attachments/aea2a6dd0a846f773bf8.doc",
+      "sha256": "c1479722090d54295a9e27af70382149d495a4796149e8c7ed8b3b6650978e3f",
+      "bytes": 35328,
+      "message": "已核对历史处罚决定书缓存，未使用引用该文号的通知。"
     },
     "DOC-09e21b178ca8c73b": {
       "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260907320547994712.doc",
@@ -899,17 +899,17 @@
       "message": "已从官方地址核验并保留原始附件。"
     },
     "DOC-21c15e04e76a8f83": {
-      "originalUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=778e1ba7f42443809a008f402e42adf3.docx",
+      "originalUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=6f80b53d39fc4a00a9c844b1dbafa3b5.docx",
       "sourcePageUrl": "https://zhejiang.chinatax.gov.cn/art/2026/12/29/art_17803_664146.html",
       "linkType": "attachment",
-      "status": "cached",
-      "checkedAt": "2027-01-01T08:48:26+08:00",
+      "status": "cached_previous",
+      "checkedAt": "2027-01-01T01:33:40+08:00",
       "statusCode": 200,
       "contentType": "text/html",
-      "cachedUrl": "/official-attachments/61f468d5a9eeb310f9e0.docx",
-      "sha256": "948c87bb4ba1dc595c4e1af04df709e562c00dc6a93ff4654b7a2415a6a00d73",
-      "bytes": 17755,
-      "message": "已从官方地址核验并保留原始附件。"
+      "cachedUrl": "/official-attachments/2131e987a98de4d249f7.docx",
+      "sha256": "277eb9a1838cfc9e9d7ae18cd819b9ce23b1a261c62c8d4c02011dd2a2980afb",
+      "bytes": 24314,
+      "message": "已核对历史处罚决定书缓存，未使用引用该文号的通知。"
     },
     "DOC-22a87f25f913a071": {
       "originalUrl": "https://guangxi.chinatax.gov.cn/hechi/tzgg_15562/tzgg_15563/202610/P020261030427086594411.doc",
@@ -4110,17 +4110,17 @@
       "message": "已从官方地址核验并保留原始附件。"
     },
     "DOC-def81dc34b5e89f7": {
-      "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229558266031209.pdf",
+      "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/P020261020339765063093.docx",
       "sourcePageUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html",
       "linkType": "attachment",
-      "status": "cached",
-      "checkedAt": "2027-01-01T08:51:00+08:00",
+      "status": "cached_previous",
+      "checkedAt": "2027-01-01T01:36:17+08:00",
       "statusCode": 200,
-      "contentType": "application/pdf",
-      "cachedUrl": "/official-attachments/545df16b8b6353e55bac.pdf",
-      "sha256": "3db166ccc8506be9c5c2fa3196699632cb6c5aff6f9ae478c8b98ba3cf129e4f",
-      "bytes": 48321,
-      "message": "已从官方地址核验并保留原始附件。"
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "cachedUrl": "/official-attachments/a02dfe5ab26093146661.docx",
+      "sha256": "2cc6230685d1015a5c2b2dfe03acf124bb2fec0dfecd96732643f42ac81e75c7",
+      "bytes": 26150,
+      "message": "已核对历史处罚决定书缓存，未使用引用该文号的通知。"
     },
     "DOC-defcb1d68abafa8e": {
       "originalUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261207644424362189.wps",

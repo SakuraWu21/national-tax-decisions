@@ -18,6 +18,26 @@ import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_direct_official_file_uses_total_and_signature_date(self):
+        url = "https://hunan.chinatax.gov.cn/files/publicfile/ewebeditor/20261230145238644.doc"
+        body = ("国家税务总局衡阳市税务局第三稽查局\n税务处理决定书\n衡税三稽处〔2026〕31号\n"
+                "测试示例有限公司：\n追缴企业所得税120元。\n综上所述，处理意见如下：\n"
+                "1.追缴税款150元，其中：印花税30元，企业所得税120元；\n限你缴纳。\n2026年12月11日")
+        fetched = updater.FetchResult(url, url, True, 200, "application/msword", b"", body, "税务处理决定书", "正常")
+        rows, _ = updater.parse_fetch(updater.SearchHit(url), fetched, date(2026, 1, 1), True)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["追缴税款金额"], 150)
+        self.assertEqual(rows[0]["决定书作出日期"], "2026-12-11")
+        self.assertIn("印花税30元", rows[0]["处理或处罚结果"])
+
+    def test_reference_only_and_third_party_search_results(self):
+        number = "南市税三稽罚〔2026〕40号"
+        for title in ("纳税信用修复告知书", "催告书（行政强制执行适用）"):
+            other = {"label": number, "text": title + "\n就税务行政处罚决定书" + number}
+            self.assertIsNone(updater.attachment_for_doc([other], "税务行政处罚决定书", number))
+        self.assertFalse(updater.relevant_candidate(updater.SearchHit(
+            "https://example.org/post", "税务稽查流程", "Bing RSS")))
+
     def test_city_indexes_extract_three_layouts_without_executing_javascript(self):
         day = "2026-12-29"
         title = "税务处理决定书送达公告"
@@ -83,6 +103,9 @@ class ContinuousUpdateTests(unittest.TestCase):
         self.assertEqual(updater.word_unicode_body(word[:-2], clx), "")
         self.assertEqual(updater.word_unicode_body(word, clx[:-2]), "")
         word[512:522] = "12××号".encode("utf-16le")
+        self.assertEqual(updater.word_unicode_body(word, clx), "")
+        invalid = "202625年612月2212日".encode("utf-16le")
+        word[512:512 + len(invalid)] = invalid
         self.assertEqual(updater.word_unicode_body(word, clx), "")
         url = "https://www.yuxi.gov.cn/example.doc"
         result = updater.FetchResult(url, url, True, 200, "application/msword", b"", body, "", "正常")

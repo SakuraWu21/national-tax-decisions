@@ -709,6 +709,8 @@ def relevant_candidate(hit: SearchHit) -> bool:
     if any(token in host for token in ("bing.com", "baidu.com", "google.com", "sogou.com", "so.com")):
         return False
     title = clean_text(hit.title)
+    if hit.provider in {"Bing HTML", "Bing RSS", "百度"} and not is_official_url(url):
+        return False
     if hit.provider in {"Bing HTML", "Bing RSS", "百度"} and title:
         # A gov.cn search match alone also returns unrelated news, login and service pages.
         return bool(re.search(r"税务.{0,8}(?:处理|处罚|稽查|送达|决定书)|税.{0,3}稽|稽查局|税收违法", re.sub(r"\s+", "", title)))
@@ -765,6 +767,14 @@ def discover_candidates(
     # Independent discovery inside the municipal domains, also covering older notices.
     city_queries = {f'site:{domain} "税务局" "决定书" "送达"': domain for domain in CITY_HOSTS}
     tasks.extend((discover_bing_html, query) for query in city_queries)
+    # Look for publicly indexed original files even when the corresponding HTML is unavailable.
+    daily_extension = ("doc", "pdf", "docx")[TODAY.toordinal() % 3]
+    file_queries = {
+        f'site:{domain} "{doc}" "稽查局" filetype:{daily_extension}': domain
+        for domain in PRIORITY_TAX_HOSTS
+        for doc in DOC_TYPES
+    }
+    tasks.extend((discover_baidu, query) for query in file_queries)
 
     # 搜索入口彼此独立，可并行；每个任务使用自己的会话，避免跨线程共享连接状态。
     with ThreadPoolExecutor(max_workers=8) as executor:
@@ -781,6 +791,10 @@ def discover_candidates(
                 if query in city_queries:
                     domain = city_queries[query]
                     found = [hit for hit in found if urlparse(normalize_url(hit.url)).hostname == domain]
+                if query in file_queries:
+                    found = [hit for hit in found
+                             if urlparse(normalize_url(hit.url)).hostname == file_queries[query]
+                             and re.search(r"\.(?:docx?|pdf|wps)(?:$|[?&#])", normalize_url(hit.url), re.I)]
                 hits.extend(found)
                 if discovery_audits is not None and provider in (discover_official_index, discover_city_index):
                     discovery_audits.append({
@@ -871,7 +885,9 @@ def word_unicode_body(word: bytes, table: bytes) -> str:
     text = word[start:start + count * 2].decode("utf-16le")
     # Some legacy files retain deleted template text beside the final version.
     # Never publish a merged placeholder/decision header as a case.
-    if re.search(r"\d\s*[×xX]{2,}\s*号", text[:180]):
+    if re.search(r"\d\s*[×xX]{2,}\s*号", text[:180]) or re.search(
+        r"(?<!\d)20\d{3,}年\d{3,}月\d{3,}日", text
+    ):
         return ""
     return re.sub(r"[\x00-\x08\x0e-\x1f]", " ", text.replace("\r", "\n"))
 
@@ -1377,7 +1393,13 @@ def extract_amounts(text: str) -> dict[str, float | None]:
             tax_pairs.extend(unique_sentence_pairs)
             if any(token in sentence for token in ("合计", "综上", "共应", "本次检查决定")):
                 aggregate_sums.append(sum(amount for _, amount in unique_sentence_pairs))
-    if aggregate_sums:
+    # A labelled total followed by its breakdown already includes every listed tax.
+    totals = {parse_money(m.group(1)) for m in re.finditer(
+        r"(?:追缴|补缴)税款(?:合计|共计)?\s*(?:人民币)?\s*" + AMOUNT_PATTERN + r"\s*[,，]\s*其中", compact
+    )}
+    if len(totals) == 1:
+        values["追缴税款金额"] = totals.pop()
+    elif aggregate_sums:
         values["追缴税款金额"] = round(max(aggregate_sums), 2)
     elif tax_pairs:
         unique_pairs = list(dict.fromkeys(tax_pairs))
@@ -1420,6 +1442,9 @@ def extract_fact(text: str) -> str:
 
 
 def extract_result(text: str) -> str:
+    summary = re.search(r"(?:综上所述[，,])?处理意见如下[:：]\s*(.{1,800}?)(?=\n\s*限你)", text, re.S)
+    if summary and "追缴税款" in summary[1]:
+        return clean_text(summary[1])
     sentences = [clean_text(s) for s in re.split(r"(?<=[。；;])|\n", text)]
     chosen = []
     for sentence in sentences:
@@ -1431,11 +1456,20 @@ def extract_result(text: str) -> str:
     return clean_text(" ".join(chosen))[:1000]
 
 
+def reference_only(text: str) -> bool:
+    """A notice of enforcement or credit repair can cite a decision without containing it."""
+    header = re.sub(r"\s+", "", text[:180])
+    return bool(re.search(r"催告书|纳税信用修复告知书|行政处罚事项告知书|不予税务行政处罚决定书",
+                          DOC_NO_PATTERN.split(header, maxsplit=1)[0]))
+
+
 def attachment_for_doc(attachments: list[dict], doc_type: str, doc_no: str) -> dict | None:
     normalized = normalized_doc_no(doc_no)
     # A cross-reference in a decision is not the document's own number.
     candidates = []
     for item in attachments:
+        if reference_only(item.get("text", "")):
+            continue
         header = DOC_NO_PATTERN.search(item.get("text", "")[:180])
         if not header:
             candidates.append(item)
@@ -1511,9 +1545,14 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
         audit["skip_reason"] = "税务执法文书式样，非个案决定书"
         return [], audit
 
+    direct_file = bool(re.search(r"\.(?:pdf|docx?|wps)(?:$|[?&#])", fetched.final_url, re.I)
+                       and "html" not in fetched.content_type)
+    if direct_file and reference_only(fetched.text):
+        audit["skip_reason"] = "附件仅引用原决定书"
+        return [], audit
     attachment_corpus = "\n".join(
         f"{attachment.get('label', '')}\n{attachment.get('text', '')}"
-        for attachment in fetched.attachments
+        for attachment in fetched.attachments if not reference_only(attachment.get("text", ""))
     )
     title_and_text = f"{fetched.title}\n{fetched.text}\n{attachment_corpus}"
     if urlparse(hit.url).hostname in CITY_HOSTS:
@@ -1644,7 +1683,10 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
                 "罚款金额": amounts["罚款金额"],
                 "没收违法所得金额": amounts["没收违法所得金额"],
                 "处理或处罚结果": result,
-                "决定书作出日期": extract_decision_date(attachment_text, doc_no, publication_date),
+                "决定书作出日期": extract_decision_date(
+                    fetched.text if direct_file and len(doc_numbers_global) == 1 else attachment_text,
+                    doc_no, publication_date,
+                ),
                 "官方发布日期": publication_date if level != "第三方待核验" else "",
                 "第三方收录日期": publication_date if level == "第三方待核验" else "",
                 "首次发现日期": TODAY.isoformat(),
@@ -1663,6 +1705,7 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
             record["案件组ID"] = build_group_id(record)
             header = DOC_NO_PATTERN.search(attachment_text[:180])
             if (attachment_ok and header and is_official_url(attachment_url)
+                    and doc_type in re.sub(r"\s+", "", attachment_text[:header.start()])
                     and normalized_doc_no(header.group("no")) == normalized_doc_no(doc_no)
                     and comparison_text(subject) in comparison_text(attachment_text)):
                 record["_matched_attachment"] = True

@@ -201,12 +201,12 @@
     "relatedPenaltyDocumentNumber": null,
     "violationFacts": "我局(所)于2025年5月22日至2026年12月9日对你(单位)(地址:湖南省衡阳市常宁市水口山镇水口山经济开发区工业园双园路)2022年1月1日至2024年12月31日涉税情况进行了检查,违法事实及处理决定如下: 4.根据《国家税务总局关于进一步做好税收违法案件查处有关工作的通知》(税总发〔2017〕30号)“对未采取欺骗、隐瞒手段,只是因理解税收政策不准确、计算错误等失误导致未缴、少缴税款的,依法追缴税款、滞纳金,不定性为偷税”之规定,对你单位因理解税收政策不准确少申报缴纳的税款17313132.28元,不定性为偷税。 3.你单位因理解税收政策不准确少申报缴纳的税款,不定性为偷税。",
     "taxTypes": "增值税、企业所得税、印花税",
-    "recoveredTaxAmount": 17308177.28,
+    "recoveredTaxAmount": 17313132.28,
     "lateFeeAmount": null,
     "fineAmount": null,
     "confiscatedIncomeAmount": null,
-    "result": "经检查账簿凭证及合同发现,你单位存在借款合同未按规定申报缴纳印花税的情况,应补缴印花税4955元,其中:2022年500元=10000000×0.05‰,2023年3065元=61300000×0.05‰,2024年1390元=27800000×0.05‰。 根据《中华人民共和国税收征收管理法实施细则》第四十七条和参照《企业所得税核定征收办法》第八条之规定,你单位主要从事废旧电池的回收及销售,未进行加工处理,属于批发和零售贸易业,参考此类行业应税所得率,拟对你单位2022年至2023年企业所得税按照4%应税所得率核定应纳税额,应补缴企业所得税合计17308177.28元,其中: 应补缴企业所得税7110475.26元=7257629.51-147154.25。 应补缴企业所得税10197702.02=10213245.87-15543.85。",
-    "decisionDate": null,
+    "result": "1.追缴税款17313132.28元,其中:印花税4955元,企业所得税17308177.28元;\n2.对追缴的税款17313132.28元从滞纳税款之日起按日加收万分之五的滞纳金;\n3.你单位因理解税收政策不准确少申报缴纳的税款,不定性为偷税。",
+    "decisionDate": "2026-12-11",
     "officialPublishDate": "2026-12-30",
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2027-01-01",
@@ -219,7 +219,7 @@
     "backupUrl": null,
     "pageTitle": "国家 税务总局 衡阳市税务局第三 稽查局",
     "pageStatus": "正常",
-    "notes": null
+    "notes": "按官方附件落款和处理意见核对。官网日期取自附件文件名,公告页发布日期未独立核实。"
   },
   {
     "id": "DOC-bb153f1f8ea49aad",
@@ -1436,11 +1436,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://zhejiang.chinatax.gov.cn/art/2026/12/29/art_17803_664146.html",
-    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=778e1ba7f42443809a008f402e42adf3.docx",
+    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=6f80b53d39fc4a00a9c844b1dbafa3b5.docx",
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告〔2026〕119号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-09-20”,新值“2026-12-24”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 复核后保留原处罚决定书附件,排除引用该文号的其他通知。"
   },
   {
     "id": "DOC-146dcfb87007af1f",
@@ -12943,11 +12943,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229558266031209.pdf",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/P020261020339765063093.docx",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西维杰能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-10-19”未静默覆盖。 字段“官方发布日期”存在冲突:保留原值“2026-10-20”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446050.html”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-12-09”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-10-19”未静默覆盖。 字段“官方发布日期”存在冲突:保留原值“2026-10-20”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446050.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/P020261020339765063093.docx”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229558266031209.pdf”未静默覆盖。 原处罚附件文号不完整,文号需结合公告核对。 复核后保留原处罚决定书附件,排除引用该文号的其他通知。"
   },
   {
     "id": "DOC-7871fd73c9b6adb1",
@@ -16310,11 +16310,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西探凯能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。 字段“决定书作出日期”存在冲突:保留原值“2026-09-09”,新值“2026-12-09”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。 复核后保留原处罚决定书附件,排除引用该文号的其他通知。"
   },
   {
     "id": "DOC-10cf6babfc7930ad",
@@ -18773,8 +18773,8 @@
     "documentNumber": "南市税三稽处〔2026〕22号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕22号",
     "relatedPenaltyDocumentNumber": null,
-    "violationFacts": "我局于202625年612月2212日至2026年62月2926日对你公司(地址:南宁市良庆区建设路2号鑫金时代城10号楼4单元704号房)2015年01月01日至2015年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 经查,你公司2015年未取得增值税发票。 取得发票情况?经查,你公司自开业以来共领用25份增值税专用发票(中文三联无金额限制版),发票代码:4500144130,发票号码:02198294~02198318,领票日期是2015年11月23日。 经查,你公司自开业以来共领用25份增值税专用发票(中文三联无金额限制版),发票代码:4500144130,发票号码:02198294-02198318,领票日期是2015年11月23日。 经查,你公司2015年期间未取得发票,总共开具25份增值税专用发票,发票金额合计2,498,555.58元,税额合计424,754.42元,价税合计2,923,310.00元,发票状态均为“失控”,其中:发票代码:4500144130,发票号码:02198296~-02198318(23份),开票日期:2015年11月29日,货物名称:钢材,发票金额合计2,299,410.28元,税额合计390,899.72元,价税合计2,690,310.00元,购方名称:武汉鑫泰隆源商贸有限公司; 《国家税务总局武汉市税务局第一稽查局税务处理决定书》(武税一稽处〔2025〕160号)证实上述23份增值税专用发票已证实为虚开发票。 经查,你公司脱离税收监管,未履行申报纳税义务,已走逃失联,检查组未能获得你公司任何货物出入库资料、仓储资料、物流运输资料等证明业务真实性的资料。",
-    "taxTypes": "增值税",
+    "violationFacts": null,
+    "taxTypes": null,
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
@@ -18785,7 +18785,7 @@
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-12",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "完整文书",
+    "completeness": "仅公告送达/仅文号线索",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202608/t20260811_438258.html",
@@ -18793,7 +18793,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第三稽查局 税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“当事人名称”存在冲突:保留原值“南宁义战商贸有限公司”,新值“南市税稽不罚〔〕号”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“当事人名称”存在冲突:保留原值“南宁义战商贸有限公司”,新值“南市税稽不罚〔〕号”未静默覆盖。 附件有修订文字重叠,暂保留文号线索。"
   },
   {
     "id": "DOC-71e977431ec712e6",
