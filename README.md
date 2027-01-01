@@ -28,6 +28,10 @@ npm run dev
 
 固定公告栏目见 `config/official_indexes.txt`。扫描包括 HTML 链接和内嵌 XML 公告行。同一栏目在重试队列和直扫任务中只计一次。总局官网只返回脚本时，采集器会尝试使用已安装的 Chrome 读取页面。未读到正文、访问受限或浏览器不可用时保留重试记录。
 
+优先复测福建、河南、湖南、安徽、四川五个税务站点，按站点交错检查，站内优先处理日期较近的候选。另从福州、泉州、三明、郑州、周口、怀化、淮北、广安市政府公告栏目查找税务决定书和送达公告。栏目清单在 `scripts/update_tax_decisions.py` 的 `CITY_INDEXES`，扫描各栏目首页可见列表并补做站点限定搜索。公告标题只用于发现候选，入库前需读取官方正文或附件。
+
+市政府栏目数量与可读数量在 `update-status.json` 中分别记为 `municipalIndexes` 和 `readableMunicipalIndexes`，逐省状态见 `source-health.json`。栏目可读只说明已取得带日期的公告行。原税务网址的失败仍单独记录和重试。
+
 ```powershell
 python scripts/update_tax_decisions.py --force-full
 ```

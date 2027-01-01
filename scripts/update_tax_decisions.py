@@ -187,7 +187,21 @@ DOMAIN_PROVINCES = {
     "gansu": "甘肃省", "qinghai": "青海省", "ningxia": "宁夏回族自治区",
     "xinjiang": "新疆维吾尔自治区",
 }
-CORE_SOURCE_PROVINCES = ("福建省", "河南省", "贵州省", "广西壮族自治区", "广东省", "江苏省", "浙江省")
+CORE_SOURCE_PROVINCES = ("福建省", "河南省", "湖南省", "安徽省", "四川省", "贵州省", "广西壮族自治区", "广东省", "江苏省", "浙江省")
+CITY_PROVIDER = "市政府公告栏目"
+# Independent public notices. Never use a working city index to clear a failed tax URL.
+CITY_INDEXES = {
+    "https://www.fuzhou.gov.cn/zwgk/tzgg/": "福建省",
+    "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/gggs/": "福建省",
+    "https://www.sm.gov.cn/zw/gsgg/": "福建省",
+    "https://www.zhengzhou.gov.cn/news6/index.jhtml": "河南省",
+    "https://www.zhoukou.gov.cn/sitesources/zksrmzf/page_pc/xwzx/tzgg/list1.html": "河南省",
+    "https://www.huaihua.gov.cn/huaihua/c101114/list.shtml": "湖南省",
+    "https://www.huaibei.gov.cn/xwzx/gsgg/index.html": "安徽省",
+    "https://www.guang-an.gov.cn/gasrmzfw/tzgg/pc/list.html": "四川省",
+}
+CITY_HOSTS = {urlparse(url).hostname: province for url, province in CITY_INDEXES.items()}
+PRIORITY_TAX_HOSTS = tuple(f"{p}.chinatax.gov.cn" for p in ("fujian", "henan", "hunan", "anhui", "sichuan"))
 
 TAX_NAMES = [
     "增值税", "企业所得税", "个人所得税", "消费税", "城市维护建设税", "城建税",
@@ -572,6 +586,84 @@ def index_links(html: str) -> list:
     return soup.find_all("a", href=True)
 
 
+def city_rows(html: str, url: str) -> dict[str, tuple[str, date]]:
+    """Read dated municipal announcement rows without running page scripts."""
+    base = urlparse(url)
+    prefix = base.path.rsplit("/", 1)[0] + "/"
+    # Zhoukou's links retain the /sitesources/ prefix after an HTTP redirect.
+    if base.hostname == "www.zhoukou.gov.cn":
+        prefix = "/sitesources/zksrmzf/page_pc/xwzx/tzgg/"
+    rows = {}
+
+    def add(href, label, stamp):
+        if not all(isinstance(v, str) and v.strip() for v in (href, label, stamp)):
+            return
+        target = normalize_url(urljoin(url, href))
+        parsed = urlparse(target)
+        if parsed.scheme not in ("http", "https") or parsed.netloc != base.netloc:
+            return
+        if not parsed.path.startswith(prefix) or parsed.path == base.path:
+            return
+        match = DATE_PATTERN.search(stamp)
+        if not match:
+            return
+        try:
+            published = date(*map(int, match.groups()))
+        except ValueError:
+            return
+        if published <= TODAY:
+            rows[target] = (clean_text(label), published)
+
+    if base.hostname == "www.quanzhou.gov.cn":
+        for stamp, label, href in re.findall(
+            r'''"docreltime"\s*:\s*'([^']+)'\s*,\s*"doctitle"\s*:\s*'([^']+)'\s*,\s*"docpuburl"\s*:\s*'([^']+)'\s*''',
+            html,
+        ):
+            add(href, label, stamp)
+    elif base.hostname == "www.guang-an.gov.cn":
+        match = re.search(r"\barticleList\s*:\s*(?=\[)", html)
+        if match:
+            items, _ = json.JSONDecoder().raw_decode(html, match.end())
+            for item in items:
+                try:
+                    links = item["urls"]
+                    link = json.loads(links) if isinstance(links, str) else links
+                    add(link["pc"], item["title"], item["pubDate"])
+                except (ValueError, TypeError, KeyError):
+                    continue
+    else:
+        for anchor in index_links(html):
+            context = anchor.get_text(" ", strip=True)
+            if not DATE_PATTERN.search(context) and anchor.parent:
+                context = anchor.parent.get_text(" ", strip=True)
+                if len(context) > 300 or len(set(DATE_PATTERN.findall(context))) > 1:
+                    continue
+            add(anchor["href"], anchor.get("title") or anchor.get_text(" ", strip=True), context)
+    return rows
+
+
+def discover_city_index(session: requests.Session, index_url: str, evidence: dict) -> list[SearchHit]:
+    response = session.get(index_url, timeout=(8, 20))
+    evidence.update(status_code=response.status_code, final_url=normalize_url(response.url))
+    response.raise_for_status()
+    if urlparse(response.url).netloc != urlparse(index_url).netloc or urlparse(response.url).path == "/":
+        raise ValueError("未到达市政府公告栏目")
+    response.encoding = "utf-8" if b"utf-8" in response.content[:6000].lower() else response.apparent_encoding
+    rows = city_rows(response.text, index_url)
+    if not rows:
+        raise ValueError("未取得带日期的市政府公告列表")
+    evidence.update(listed=len(rows), newest=max(stamp for _, stamp in rows.values()).isoformat())
+    cutoff = TODAY - timedelta(days=OFFICIAL_INDEX_LOOKBACK_DAYS)
+    return [
+        SearchHit(target, label, CITY_PROVIDER, index_url)
+        for target, (label, stamp) in rows.items()
+        if stamp >= cutoff and re.search(
+            r"税务(?:行政处罚|处理)决定书|税务文书送达|税务局.{0,50}(?:送达|处罚|决定书)|税.{0,4}稽[处罚]",
+            re.sub(r"\s+", "", label),
+        )
+    ]
+
+
 def discover_official_index(session: requests.Session, index_url: str, evidence: dict | None = None) -> list[SearchHit]:
     """直接扫描官方公告栏目中的近期文章链接。"""
     response = session.get(index_url, timeout=(9, 28), allow_redirects=True)
@@ -634,7 +726,7 @@ def hit_priority(hit: SearchHit) -> int:
         return 40
     if hit.query == "pending-or-invalid":
         return 30
-    if hit.provider in {"税务机关公告栏目", "固定官方入口"}:
+    if hit.provider in {"税务机关公告栏目", "固定官方入口", CITY_PROVIDER}:
         return 20
     return 10
 
@@ -667,33 +759,42 @@ def discover_candidates(
         if index % 2 == 0:
             tasks.append((discover_baidu, query))
     for index_url in official_index_urls(existing_records):
-        tasks.append((discover_official_index, index_url))
+        if urlparse(index_url).hostname not in CITY_HOSTS:
+            tasks.append((discover_official_index, index_url))
+    tasks.extend((discover_city_index, url) for url in CITY_INDEXES)
+    # Independent discovery inside the municipal domains, also covering older notices.
+    city_queries = {f'site:{domain} "税务局" "决定书" "送达"': domain for domain in CITY_HOSTS}
+    tasks.extend((discover_bing_html, query) for query in city_queries)
 
     # 搜索入口彼此独立，可并行；每个任务使用自己的会话，避免跨线程共享连接状态。
     with ThreadPoolExecutor(max_workers=8) as executor:
         future_map = {}
         for provider, query in tasks:
             evidence = {}
-            args = (evidence,) if provider is discover_official_index else ()
+            args = (evidence,) if provider in (discover_official_index, discover_city_index) else ()
             future_map[executor.submit(provider, new_session(), query, *args)] = (provider, query, evidence)
         for future in as_completed(future_map):
             provider, query, evidence = future_map[future]
+            source = CITY_PROVIDER if provider is discover_city_index else "税务机关公告栏目"
             try:
                 found = future.result()
+                if query in city_queries:
+                    domain = city_queries[query]
+                    found = [hit for hit in found if urlparse(normalize_url(hit.url)).hostname == domain]
                 hits.extend(found)
-                if discovery_audits is not None and provider is discover_official_index:
+                if discovery_audits is not None and provider in (discover_official_index, discover_city_index):
                     discovery_audits.append({
                         "checked_at": RUN_NOW.isoformat(timespec="seconds"),
-                        "provider": "税务机关公告栏目", "query": query, "url": normalize_url(query),
+                        "provider": source, "query": query, "url": normalize_url(query),
                         **evidence, "page_state": "栏目可读",
                         "title": "", "error": "", "records": 0, "candidates": len(found),
                     })
             except Exception as exc:
                 errors.append(f"{provider.__name__}: {query}: {type(exc).__name__}: {exc}")
-                if discovery_audits is not None and is_official_url(query):
+                if discovery_audits is not None and provider in (discover_official_index, discover_city_index):
                     discovery_audits.append({
                         "checked_at": RUN_NOW.isoformat(timespec="seconds"),
-                        "provider": "税务机关公告栏目",
+                        "provider": source,
                         "query": query,
                         "url": normalize_url(query),
                         "final_url": normalize_url(query),
@@ -1009,7 +1110,7 @@ def extract_publication_date(text: str, url: str) -> str:
 
 def locate_region(title: str, text: str, url: str) -> tuple[str, str, str]:
     haystack = f"{title}\n{text[:5000]}\n{url}"
-    province = ""
+    province = CITY_HOSTS.get(urlparse(url).hostname, "")
     host_prefix = urlparse(url).netloc.lower().split(".")[0]
     if host_prefix in DOMAIN_PROVINCES:
         province = DOMAIN_PROVINCES[host_prefix]
@@ -1415,6 +1516,12 @@ def parse_fetch(hit: SearchHit, fetched: FetchResult, start_date: date, full_run
         for attachment in fetched.attachments
     )
     title_and_text = f"{fetched.title}\n{fetched.text}\n{attachment_corpus}"
+    if urlparse(hit.url).hostname in CITY_HOSTS:
+        if (not is_official_url(fetched.final_url)
+                or not re.search(r"税务局.{0,25}(?:稽查局|送达|决定书)|国家税务总局.{1,30}税务局",
+                                 re.sub(r"\s+", "", fetched.text + attachment_corpus))):
+            audit["skip_reason"] = "市政府页面正文未核实税务机关"
+            return [], audit
     publication_date = extract_publication_date(title_and_text, fetched.final_url)
     if publication_date:
         published = date.fromisoformat(publication_date)
@@ -2318,6 +2425,11 @@ def update_retry_queue(existing: dict[str, dict], audits: list[dict]) -> dict[st
 
 def province_for_audit(audit: dict) -> str:
     url = normalize_url(audit.get("final_url") or audit.get("url") or "")
+    host = urlparse(url).hostname or ""
+    if host in CITY_HOSTS:
+        return CITY_HOSTS[host]
+    if host.endswith(".chinatax.gov.cn") and host.split(".")[-4] in DOMAIN_PROVINCES:
+        return DOMAIN_PROVINCES[host.split(".")[-4]]
     host_prefix = urlparse(url).netloc.lower().split(".")[0]
     if host_prefix in DOMAIN_PROVINCES:
         return DOMAIN_PROVINCES[host_prefix]
@@ -2337,7 +2449,8 @@ def write_source_health(audits: list[dict]) -> tuple[dict, list[str]]:
     failed_sources = []
     retry_queue = load_retry_queue()
     for province in CORE_SOURCE_PROVINCES:
-        matching = [audit for audit in audits if province_for_audit(audit) == province]
+        matching = [audit for audit in audits if province_for_audit(audit) == province
+                    and urlparse(audit.get("url", "")).hostname not in CITY_HOSTS]
         successful = sum(
             1 for audit in matching
             if not transient_access_failure(audit)
@@ -2372,7 +2485,11 @@ def write_source_health(audits: list[dict]) -> tuple[dict, list[str]]:
                 "lastCheckedAt": old.get("lastCheckedAt"),
                 "lastError": old.get("lastError", ""),
             }
-        item["pendingRetries"] = sum(1 for url in retry_queue if province_for_audit({"url": url}) == province)
+        item["pendingRetries"] = sum(1 for url in retry_queue if province_for_audit({"url": url}) == province
+                                     and urlparse(url).hostname not in CITY_HOSTS)
+        city = [a for a in audits if a.get("provider") == CITY_PROVIDER and CITY_INDEXES.get(a["url"]) == province]
+        item["municipalIndexesChecked"] = len(city)
+        item["municipalIndexesReadable"] = sum(a.get("page_state") == "栏目可读" for a in city)
         if item["pendingRetries"] and item["status"] == "healthy":
             item["status"] = "degraded"
         if item["status"] in {"degraded", "unreachable"}:
@@ -2460,7 +2577,9 @@ def build_search_coverage(audits: list[dict], queue: dict[str, dict], run_mode: 
         ),
         "auditedPages": len(audits),
         "indexPages": sum(a.get("provider") == "税务机关公告栏目" and a.get("query") == a.get("url") for a in audits),
-        "readableIndexes": sum(a.get("page_state") == "栏目可读" for a in audits),
+        "readableIndexes": sum(a.get("page_state") == "栏目可读" and a.get("provider") != CITY_PROVIDER for a in audits),
+        "municipalIndexes": sum(a.get("provider") == CITY_PROVIDER and a.get("query") == a.get("url") for a in audits),
+        "readableMunicipalIndexes": sum(a.get("page_state") == "栏目可读" and a.get("provider") == CITY_PROVIDER for a in audits),
         "accessiblePages": accessible,
         "failedPages": failed,
         "unresolvedPages": unresolved,
@@ -2525,6 +2644,21 @@ def write_public_artifacts(records: list[dict], log_entry: dict, failed_sources:
     atomic_write_json(PUBLIC_STATUS_PATH, status)
     shutil.copy2(XLSX_PATH, PUBLIC_XLSX_PATH)
     shutil.copy2(CSV_PATH, PUBLIC_CSV_PATH)
+
+
+def order_retries(hits: list[SearchHit]) -> list[SearchHit]:
+    """Start with each priority region's newest dated case, interleaving independent origins."""
+    groups = {host: [] for host in PRIORITY_TAX_HOSTS}
+    rest = []
+    for hit in hits:
+        if hit.query != "retry-queue":
+            rest.append(hit)
+            continue
+        groups.setdefault(urlparse(hit.url).hostname, []).append(hit)
+    for batch in groups.values():
+        batch.sort(key=lambda h: date_from_listing_url(h.url) or date.min, reverse=True)
+    ordered = [batch[i] for i in range(max(map(len, groups.values()))) for batch in groups.values() if i < len(batch)]
+    return ordered + rest
 
 
 def process_hits(hits: list[SearchHit], start_date: date, full_run: bool) -> tuple[list[dict], list[dict]]:
@@ -2602,7 +2736,7 @@ def main() -> int:
             queued_hits = retry_queue_hits(existing_retry_queue)
             # 固定优先级：持久化失败/历史复核 > 官方栏目 > 搜索引擎。
             hits = merge_search_hits(hits, historical_hits, queued_hits)
-            hits = separate_index_retries(hits, discovery_audits)
+            hits = order_retries(separate_index_retries(hits, discovery_audits))
         if args.max_pages:
             hits = hits[:args.max_pages]
         console(f"发现并去重候选链接：{len(hits)} 个")

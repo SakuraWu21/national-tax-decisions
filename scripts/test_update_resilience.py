@@ -18,6 +18,49 @@ import cache_official_attachments as attachment_cache
 
 
 class ContinuousUpdateTests(unittest.TestCase):
+    def test_city_indexes_extract_three_layouts_without_executing_javascript(self):
+        day = "2026-12-29"
+        title = "税务处理决定书送达公告"
+        for city, href, markup in (
+            ("quanzhou", "./202612/t20261229_1.htm",
+             '''<script>{"docreltime": '2026-12-29',"doctitle": '税务处理决定书送达公告',"docpuburl": './202612/t20261229_1.htm'}</script>'''),
+            ("guang-an", "/gasrmzfw/tzgg/pc/content/1.html", "articleList: " + json.dumps([
+                {"title": title, "pubDate": day, "urls": json.dumps({"pc": "/gasrmzfw/tzgg/pc/content/1.html"})}])),
+            ("zhengzhou", "/news6/1.jhtml",
+             '<div><a href="/news6/1.jhtml" title="税务处理决定书送达公告">通知<em>2026-12-29</em></a>'
+             '<a href="https://example.org/" title="税务处理决定书">2026-12-28</a>'
+             '<a href="/news6/2.jhtml" title="其他部门行政处罚">2026-12-28</a>'
+             '<a href="/news6/3.jhtml" title="税务处理决定书">2025-12-28</a></div>'),
+        ):
+            url = next(k for k in updater.CITY_INDEXES if city in k)
+            session = Mock()
+            session.get.return_value = Mock(status_code=200, url=url, text=markup, content=markup.encode())
+            with patch.object(updater, "TODAY", date(2027, 1, 1)):
+                hits = updater.discover_city_index(session, url, {})
+            self.assertEqual([h.url for h in hits], [updater.urljoin(url, href)])
+            self.assertEqual(hits[0].title, title)
+
+    def test_municipal_listing_does_not_clear_a_tax_failure(self):
+        url = next(iter(updater.CITY_INDEXES))
+        audits = [{"provider": updater.CITY_PROVIDER, "query": url, "url": url,
+                   "page_state": "栏目可读", "status_code": 200},
+                  {"url": "https://fujian.chinatax.gov.cn/test", "status_code": 403}]
+        cov = updater.build_search_coverage(audits, {}, "scheduled")
+        self.assertEqual((cov["coverageStatus"], cov["readableIndexes"], cov["readableMunicipalIndexes"]),
+                         ("partial", 0, 1))
+        with tempfile.TemporaryDirectory() as folder, patch.object(updater, "PUBLIC_SOURCE_HEALTH_PATH", Path(folder)/"h.json"), patch.object(updater, "load_retry_queue", return_value={}):
+            sources = updater.write_source_health(audits)[0]["sources"]
+            fj = next(row for row in sources if row["source"] == "福建省")
+            self.assertEqual((fj["status"], fj["municipalIndexesReadable"]), ("unreachable", 1))
+
+    def test_order_retries_preserves_all_urls_and_prioritizes_recent_cases(self):
+        hits = [updater.SearchHit(f"https://{h}/{y}/12-20/1.html", query="retry-queue")
+                for h in reversed(updater.PRIORITY_TAX_HOSTS) for y in [2025, 2026]]
+        hits.append(updater.SearchHit("https://www.gov.cn/"))
+        result = updater.order_retries(hits)
+        self.assertCountEqual([h.url for h in result], [h.url for h in hits])
+        self.assertEqual([h.url for h in result[:5]], [f"https://{h}/2026/12-20/1.html" for h in updater.PRIORITY_TAX_HOSTS])
+
     def test_signed_chinese_date_beats_inspection_date(self) -> None:
         parse = updater.extract_decision_date
         for footer, expected in [("二〇二六年十一月二十日", "2026-11-20"),

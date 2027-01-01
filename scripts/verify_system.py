@@ -102,6 +102,12 @@ def main() -> int:
     source_health = json.loads(PUBLIC_SOURCE_HEALTH.read_text(encoding="utf-8"))
     health_sources = source_health.get("sources", [])
     required_sources = {"福建省", "河南省", "贵州省", "广西壮族自治区", "广东省", "江苏省", "浙江省"}
+    if "municipalIndexes" in status:
+        required_sources.update({"湖南省", "安徽省", "四川省"})
+        for metric, field in [("municipalIndexes", "municipalIndexesChecked"),
+                              ("readableMunicipalIndexes", "municipalIndexesReadable")]:
+            if sum(row.get(field, 0) for row in health_sources) != status[metric]:
+                fail(f"市政府公告栏目统计不一致 {metric}")
     actual_sources = {item.get("source") for item in health_sources if isinstance(item, dict)}
     if not required_sources <= actual_sources:
         fail(f"source-health.json 缺少来源：{sorted(required_sources - actual_sources)}")
