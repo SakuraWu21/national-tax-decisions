@@ -37,6 +37,43 @@
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
+    "id": "DOC-dd8048288a6ac236",
+    "caseGroupId": "CASE-5b04739a5883db21",
+    "province": "浙江省",
+    "city": "衢州市",
+    "district": null,
+    "issuingAuthority": "国家税务总局衢州市税务局第二稽查局",
+    "inspectionAuthority": "国家税务总局衢州市税务局第二稽查局",
+    "partyName": "浙江慕乔颜科技有限公司",
+    "unifiedSocialCreditCode": "91330803MAETW2KF94",
+    "legalRepresentative": null,
+    "documentType": "税务行政处罚决定书",
+    "documentNumber": "衢税稽二罚〔2026〕60号",
+    "relatedTreatmentDocumentNumber": null,
+    "relatedPenaltyDocumentNumber": "衢税稽二罚〔2026〕60号",
+    "violationFacts": "进行检查,你(单位)存在违法事实及处罚决定如下: (一)经检查,查明你公司存在以下违法事实: 经检查查明你单位存在虚开发票并走逃 (失联) 的违法事实 : 税以及2025年9月17日因未申报所属期2025年8月个人所得 税(工资薪金所得) 、2025年10月31日因未申报所属期2025 证据二:未申报户查询、税收违法行为处理台账,用以证明 发票和对应负数发票) ,价税合计12110262.20元,定性为虚开 4份,价税合计276960.00元,定性为虚开增值税普通发票。",
+    "taxTypes": "增值税、企业所得税、个人所得税、印花税、教育费附加、地方教育附加、文化事业建设费",
+    "recoveredTaxAmount": null,
+    "lateFeeAmount": null,
+    "fineAmount": 350000.0,
+    "confiscatedIncomeAmount": null,
+    "result": null,
+    "decisionDate": "2026-12-29",
+    "officialPublishDate": "2026-12-31",
+    "thirdPartyPublishDate": null,
+    "firstDiscoveredDate": "2027-01-01",
+    "lastVerifiedDate": "2027-01-01",
+    "completeness": "完整文书",
+    "sourceLevel": "税务机关官网",
+    "verificationStatus": "已核验",
+    "officialUrl": "https://zhejiang.chinatax.gov.cn/art/2026/12/31/art_9023_664240.html",
+    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=19a9f7c10ae545cfb76de2f3a82d2529.pdf",
+    "backupUrl": null,
+    "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局衢州市税务局第二稽查局税务文书送达公告",
+    "pageStatus": "附件正常",
+    "notes": null
+  },
+  {
     "id": "DOC-f287b7929a801b5b",
     "caseGroupId": "CASE-d1ddcb3c5d6cbf73",
     "province": "广西壮族自治区",
@@ -71,7 +108,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第二稽查局税务文书送达公告_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
   },
   {
     "id": "DOC-4e7d08e8b257569c",
@@ -148,6 +185,43 @@
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
   {
+    "id": "DOC-23997e466cfb3119",
+    "caseGroupId": "CASE-b2599583dfd5833d",
+    "province": "湖南省",
+    "city": "衡阳市",
+    "district": null,
+    "issuingAuthority": "国家税务总局衡阳市税务局第三稽查局",
+    "inspectionAuthority": "国家税务总局衡阳市税务局第三稽查局",
+    "partyName": "湖南众合优电网络科技有限责任公司",
+    "unifiedSocialCreditCode": "91430104MA4Q6XHF1N",
+    "legalRepresentative": null,
+    "documentType": "税务处理决定书",
+    "documentNumber": "衡税三稽处〔2026〕31号",
+    "relatedTreatmentDocumentNumber": "衡税三稽处〔2026〕31号",
+    "relatedPenaltyDocumentNumber": null,
+    "violationFacts": "我局(所)于2025年5月22日至2026年12月9日对你(单位)(地址:湖南省衡阳市常宁市水口山镇水口山经济开发区工业园双园路)2022年1月1日至2024年12月31日涉税情况进行了检查,违法事实及处理决定如下: 4.根据《国家税务总局关于进一步做好税收违法案件查处有关工作的通知》(税总发〔2017〕30号)“对未采取欺骗、隐瞒手段,只是因理解税收政策不准确、计算错误等失误导致未缴、少缴税款的,依法追缴税款、滞纳金,不定性为偷税”之规定,对你单位因理解税收政策不准确少申报缴纳的税款17313132.28元,不定性为偷税。 3.你单位因理解税收政策不准确少申报缴纳的税款,不定性为偷税。",
+    "taxTypes": "增值税、企业所得税、印花税",
+    "recoveredTaxAmount": 17308177.28,
+    "lateFeeAmount": null,
+    "fineAmount": null,
+    "confiscatedIncomeAmount": null,
+    "result": "经检查账簿凭证及合同发现,你单位存在借款合同未按规定申报缴纳印花税的情况,应补缴印花税4955元,其中:2022年500元=10000000×0.05‰,2023年3065元=61300000×0.05‰,2024年1390元=27800000×0.05‰。 根据《中华人民共和国税收征收管理法实施细则》第四十七条和参照《企业所得税核定征收办法》第八条之规定,你单位主要从事废旧电池的回收及销售,未进行加工处理,属于批发和零售贸易业,参考此类行业应税所得率,拟对你单位2022年至2023年企业所得税按照4%应税所得率核定应纳税额,应补缴企业所得税合计17308177.28元,其中: 应补缴企业所得税7110475.26元=7257629.51-147154.25。 应补缴企业所得税10197702.02=10213245.87-15543.85。",
+    "decisionDate": null,
+    "officialPublishDate": "2026-12-30",
+    "thirdPartyPublishDate": null,
+    "firstDiscoveredDate": "2027-01-01",
+    "lastVerifiedDate": "2027-01-01",
+    "completeness": "完整文书",
+    "sourceLevel": "税务机关官网",
+    "verificationStatus": "已核验",
+    "officialUrl": "https://hunan.chinatax.gov.cn/files/publicfile/ewebeditor/20261230145238644.doc",
+    "attachmentUrl": null,
+    "backupUrl": null,
+    "pageTitle": "国家 税务总局 衡阳市税务局第三 稽查局",
+    "pageStatus": "正常",
+    "notes": null
+  },
+  {
     "id": "DOC-bb153f1f8ea49aad",
     "caseGroupId": "CASE-fc801d142796f449",
     "province": "内蒙古自治区",
@@ -180,7 +254,7 @@
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/bt/tzgghhht/202612/t20261231_902107.html",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n通知公告",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -217,7 +291,7 @@
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/bt/tzgghhht/202612/t20261231_902107.html",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n通知公告",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -256,7 +330,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(南宁市昱仁商务服务有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-06-15”,新值“2026-12-09”未静默覆盖。"
   },
   {
     "id": "DOC-b1f7247a0fe782f1",
@@ -885,7 +959,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西狄泓寻建材有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。"
+    "notes": "官方附件可下载,但尚未提取到可核实的案情或金额,按文号线索收录。 Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-06-15”,新值“2026-12-09”未静默覆盖。"
   },
   {
     "id": "DOC-2459671c59af575c",
@@ -1362,11 +1436,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://zhejiang.chinatax.gov.cn/art/2026/12/29/art_17803_664146.html",
-    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=6f80b53d39fc4a00a9c844b1dbafa3b5.docx",
+    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=778e1ba7f42443809a008f402e42adf3.docx",
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告〔2026〕119号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-09-20”,新值“2026-12-24”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
   },
   {
     "id": "DOC-146dcfb87007af1f",
@@ -1884,7 +1958,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(广西驰宝汽车装备有限公司)_国家税务总局梧州市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-10-20”,新值“2026-12-15”未静默覆盖。"
   },
   {
     "id": "DOC-907e0ab52a6b22f0",
@@ -1921,7 +1995,7 @@
     "backupUrl": null,
     "pageTitle": "税务文书送达公告(广西驰宝汽车装备有限公司)_国家税务总局梧州市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-10-26”,新值“2026-12-15”未静默覆盖。"
   },
   {
     "id": "DOC-409b181889bdc8e0",
@@ -2846,7 +2920,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务行政处罚决定书》和《纳税信用修复告知书》的公告(嘉税一稽公告〔2026〕117号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-08-23”,新值“2026-12-18”未静默覆盖。"
   },
   {
     "id": "DOC-f2c14d5c0affe09c",
@@ -3436,9 +3510,9 @@
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/bt/tzgghhht/202612/t20261207_901475.html",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n通知公告",
     "pageStatus": "正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/bt/tzgghhht/202612/t20261207_901475.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/bt/xjtzgghhht/202612/t20261207_901475.html”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局-\n通知公告”,新值“国家税务总局内蒙古自治区税务局-\n旗县局通知公告”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/bt/tzgghhht/202612/t20261207_901475.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/bt/xjtzgghhht/202612/t20261207_901475.html”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局- 通知公告”,新值“国家税务总局内蒙古自治区税务局- 旗县局通知公告”未静默覆盖。"
   },
   {
     "id": "DOC-11f6b45485e0ad61",
@@ -12869,11 +12943,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/P020261020339765063093.docx",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229558266031209.pdf",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西维杰能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-10-19”未静默覆盖。 字段“官方发布日期”存在冲突:保留原值“2026-10-20”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446050.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/P020261020339765063093.docx”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229558266031209.pdf”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-10-19”未静默覆盖。 字段“官方发布日期”存在冲突:保留原值“2026-10-20”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202610/t20261020_441465.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446050.html”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-04-09”,新值“2026-12-09”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
   },
   {
     "id": "DOC-7871fd73c9b6adb1",
@@ -13500,7 +13574,7 @@
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898072.html",
     "attachmentUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013412374250345.docx",
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n旗县局通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n旗县局通知公告",
     "pageStatus": "附件正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -13535,11 +13609,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html",
-    "attachmentUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx",
+    "attachmentUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013557090721134.docx",
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n旗县局通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n旗县局通知公告",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/t20261013_898073.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/P020261013417006903908.docx”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局-\n旗县局通知公告”,新值“国家税务总局内蒙古自治区税务局-\n通知公告”未静默覆盖。 字段“主要违法事实”已根据官方附件重新解析。 字段“处理或处罚结果”已根据官方附件重新解析。 字段“附件链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013557090721134.docx”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/t20261013_898073.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/P020261013417006903908.docx”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局- 旗县局通知公告”,新值“国家税务总局内蒙古自治区税务局- 通知公告”未静默覆盖。 字段“主要违法事实”已根据官方附件重新解析。 字段“处理或处罚结果”已根据官方附件重新解析。 已按官方附件首页文号及当事人校正附件链接。"
   },
   {
     "id": "DOC-25931604ed28aaf0",
@@ -13574,9 +13648,9 @@
     "officialUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html",
     "attachmentUrl": "https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx",
     "backupUrl": null,
-    "pageTitle": "国家税务总局内蒙古自治区税务局-\n旗县局通知公告",
+    "pageTitle": "国家税务总局内蒙古自治区税务局-\r\n旗县局通知公告",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/t20261013_898073.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/P020261013417006903908.docx”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局-\n旗县局通知公告”,新值“国家税务总局内蒙古自治区税务局-\n通知公告”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方原文链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/t20261013_898073.html”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/t20261013_898073.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/xjtzgghhht/202610/P020261013417006903908.docx”,新值“https://neimenggu.chinatax.gov.cn/sjpd/eeds/tzgghhht/202610/P020261013417006903908.docx”未静默覆盖。 字段“页面标题”存在冲突:保留原值“国家税务总局内蒙古自治区税务局- 旗县局通知公告”,新值“国家税务总局内蒙古自治区税务局- 通知公告”未静默覆盖。"
   },
   {
     "id": "DOC-5ebf9231ec8de6aa",
@@ -16236,11 +16310,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html",
-    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc",
+    "attachmentUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf",
     "backupUrl": null,
     "pageTitle": "国家税务总局南宁市税务局第一稽查局税务文书送达公告(广西探凯能源有限公司)_国家税务总局南宁市税务局",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/P020260917371375939767.doc”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/P020261229559108277811.pdf”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“官方发布日期”存在冲突:保留原值“2026-09-14”,新值“2026-12-29”未静默覆盖。 字段“官方原文链接”存在冲突:保留原值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202609/t20260917_440125.html”,新值“https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202612/t20261229_446051.html”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-09-14”,新值“2023-07-01”未静默覆盖。 决定书作出日期已按官方附件末尾落款核对。 字段“决定书作出日期”存在冲突:保留原值“2026-09-09”,新值“2026-12-09”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
   },
   {
     "id": "DOC-10cf6babfc7930ad",
@@ -18199,7 +18273,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202608/t20260818_644549.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州信源行贸易有限责任公司《税务处理决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州信源行贸易有限责任公司《税务处理决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18236,7 +18310,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202608/t20260817_644360.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州元领文化传媒有限公司《税务处理决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州元领文化传媒有限公司《税务处理决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18273,7 +18347,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202608/t20260817_644361.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州元领文化传媒有限公司《税务行政处罚决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州元领文化传媒有限公司《税务行政处罚决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18310,7 +18384,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202608/t20260817_644451.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州濠鸿泰贸易有限公司《税务处理决定书》和《税务行政处罚决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州濠鸿泰贸易有限公司《税务处理决定书》和《税务行政处罚决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18347,7 +18421,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202608/t20260817_644451.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州濠鸿泰贸易有限公司《税务处理决定书》和《税务行政处罚决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州濠鸿泰贸易有限公司《税务处理决定书》和《税务行政处罚决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18680,7 +18754,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/smsswj/xxgk/sjxxgk/qtgg/202608/t20260812_644035.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达王会兰《税务处理决定书》的公告 _\n 其他公告 _\n 国家税务总局三明市税务局",
+    "pageTitle": "关于送达王会兰《税务处理决定书》的公告 _\r\n 其他公告 _\r\n 国家税务总局三明市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -18699,8 +18773,8 @@
     "documentNumber": "南市税三稽处〔2026〕22号",
     "relatedTreatmentDocumentNumber": "南市税三稽处〔2026〕22号",
     "relatedPenaltyDocumentNumber": null,
-    "violationFacts": null,
-    "taxTypes": null,
+    "violationFacts": "我局于202625年612月2212日至2026年62月2926日对你公司(地址:南宁市良庆区建设路2号鑫金时代城10号楼4单元704号房)2015年01月01日至2015年12月31日期间的涉税情况进行了检查,违法事实及处理决定如下: (二)你公司存在虚开增值税专用发票问题 经查,你公司2015年未取得增值税发票。 取得发票情况?经查,你公司自开业以来共领用25份增值税专用发票(中文三联无金额限制版),发票代码:4500144130,发票号码:02198294~02198318,领票日期是2015年11月23日。 经查,你公司自开业以来共领用25份增值税专用发票(中文三联无金额限制版),发票代码:4500144130,发票号码:02198294-02198318,领票日期是2015年11月23日。 经查,你公司2015年期间未取得发票,总共开具25份增值税专用发票,发票金额合计2,498,555.58元,税额合计424,754.42元,价税合计2,923,310.00元,发票状态均为“失控”,其中:发票代码:4500144130,发票号码:02198296~-02198318(23份),开票日期:2015年11月29日,货物名称:钢材,发票金额合计2,299,410.28元,税额合计390,899.72元,价税合计2,690,310.00元,购方名称:武汉鑫泰隆源商贸有限公司; 《国家税务总局武汉市税务局第一稽查局税务处理决定书》(武税一稽处〔2025〕160号)证实上述23份增值税专用发票已证实为虚开发票。 经查,你公司脱离税收监管,未履行申报纳税义务,已走逃失联,检查组未能获得你公司任何货物出入库资料、仓储资料、物流运输资料等证明业务真实性的资料。",
+    "taxTypes": "增值税",
     "recoveredTaxAmount": null,
     "lateFeeAmount": null,
     "fineAmount": null,
@@ -18711,7 +18785,7 @@
     "thirdPartyPublishDate": null,
     "firstDiscoveredDate": "2026-08-12",
     "lastVerifiedDate": "2027-01-01",
-    "completeness": "仅公告送达/仅文号线索",
+    "completeness": "完整文书",
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://guangxi.chinatax.gov.cn/nanning/xxgk/swjcgg/202608/t20260811_438258.html",
@@ -19346,7 +19420,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/qzsswj/xxgk/sjxxgk/qtgg_23603/202608/t20260804_643260.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于对泉州平媛贸易有限公司《税务处理决定书》送达的公告 _\n 其他公告 _\n 国家税务总局泉州市税务局",
+    "pageTitle": "关于对泉州平媛贸易有限公司《税务处理决定书》送达的公告 _\r\n 其他公告 _\r\n 国家税务总局泉州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -19605,7 +19679,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202607/t20260730_642896.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州吉伦多德贸易有限公司《税务行政处罚决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州吉伦多德贸易有限公司《税务行政处罚决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -19790,7 +19864,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202607/t20260728_642705.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州盛广弘贸易有限公司《税务处理决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州盛广弘贸易有限公司《税务处理决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -20012,7 +20086,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/smsswj/xxgk/sjxxgk/qtgg/202607/t20260720_641936.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达三明众祥房地产开发有限公司 《税务处理决定书》的公告 _\n 其他公告 _\n 国家税务总局三明市税务局",
+    "pageTitle": "关于送达三明众祥房地产开发有限公司 《税务处理决定书》的公告 _\r\n 其他公告 _\r\n 国家税务总局三明市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -20086,7 +20160,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202607/t20260715_641585.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福州顺路汽车运输有限公司《税务处理决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福州顺路汽车运输有限公司《税务处理决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -20345,7 +20419,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/qzsswj/xxgk/sjxxgk/qtgg_23603/202606/t20260626_639804.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于对泉州隆鸿服装制造有限公司《税务处理决定书》送达的公告 _\n 其他公告 _\n 国家税务总局泉州市税务局",
+    "pageTitle": "关于对泉州隆鸿服装制造有限公司《税务处理决定书》送达的公告 _\r\n 其他公告 _\r\n 国家税务总局泉州市税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -20456,7 +20530,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202606/t20260625_639700.htm",
     "attachmentUrl": "https://fujian.chinatax.gov.cn/fzsswj/xxgk/gsgg/qtl/202606/P020260625330950223658.doc",
     "backupUrl": null,
-    "pageTitle": "关于送达福建柏鹤龙发展有限公司《税务处理决定书》的公告 _\n 其他类 _\n 国家税务总局福州市税务局",
+    "pageTitle": "关于送达福建柏鹤龙发展有限公司《税务处理决定书》的公告 _\r\n 其他类 _\r\n 国家税务总局福州市税务局",
     "pageStatus": "附件正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -21307,7 +21381,7 @@
     "officialUrl": "https://fujian.chinatax.gov.cn/pingtanswj/zfxxgkzl/zfxxgkml/qtgg/202604/t20260420_633376.htm",
     "attachmentUrl": null,
     "backupUrl": null,
-    "pageTitle": "关于送达福建平潭长福海运有限公司《税务处理决定书》的公告_\n 其他公告_\n 国家税务总局平潭综合实验区税务局",
+    "pageTitle": "关于送达福建平潭长福海运有限公司《税务处理决定书》的公告_\r\n 其他公告_\r\n 国家税务总局平潭综合实验区税务局",
     "pageStatus": "正常",
     "notes": "Excel 与 CSV 历史数据已合并核对。"
   },
@@ -21864,7 +21938,7 @@
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务处理决定书》、《税务行政处罚决定书》、《纳税信用修复告知书》的公告(嘉税一稽公告(2026)2号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“主要违法事实”已根据官方附件重新解析。 字段“涉及税种”存在冲突:保留原值“增值税、个人所得税、城市维护建设税”,新值“增值税、个人所得税、城市维护建设税、教育费附加、地方教育附加”未静默覆盖。 字段“处理或处罚结果”已根据官方附件重新解析。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“主要违法事实”已根据官方附件重新解析。 字段“涉及税种”存在冲突:保留原值“增值税、个人所得税、城市维护建设税”,新值“增值税、个人所得税、城市维护建设税、教育费附加、地方教育附加”未静默覆盖。 字段“处理或处罚结果”已根据官方附件重新解析。 字段“决定书作出日期”存在冲突:保留原值“2025-09-09”,新值“2026-01-09”未静默覆盖。"
   },
   {
     "id": "DOC-316338f630372c72",
@@ -21897,11 +21971,11 @@
     "sourceLevel": "税务机关官网",
     "verificationStatus": "已核验",
     "officialUrl": "https://zhejiang.chinatax.gov.cn/art/2026/1/23/art_8938_648732.html",
-    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b9fd478b49534c8fba0d421cfe4d06cd.docx",
+    "attachmentUrl": "https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=6871faa287fb4b60bcfb96e15e9d3576.docx",
     "backupUrl": null,
     "pageTitle": "国家税务总局浙江省税务局 通知公告 国家税务总局嘉兴市税务局第一稽查局关于送达《税务处理决定书》、《税务行政处罚决定书》、《纳税信用修复告知书》的公告(嘉税一稽公告(2026)2号)",
     "pageStatus": "附件正常",
-    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-01-13”,新值“2025-09-09”未静默覆盖。 字段“附件链接”存在冲突:保留原值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=b9fd478b49534c8fba0d421cfe4d06cd.docx”,新值“https://zhejiang.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=6871faa287fb4b60bcfb96e15e9d3576.docx”未静默覆盖。"
+    "notes": "Excel 与 CSV 历史数据已合并核对。 字段“决定书作出日期”存在冲突:保留原值“2026-01-13”,新值“2025-09-09”未静默覆盖。 字段“决定书作出日期”存在冲突:保留原值“2026-01-13”,新值“2026-01-09”未静默覆盖。 已按官方附件首页文号及当事人校正附件链接。"
   },
   {
     "id": "DOC-fbbe4a664b14f54b",
